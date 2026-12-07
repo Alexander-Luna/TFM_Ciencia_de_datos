@@ -1,0 +1,32 @@
+id,inst,nombre,tipo,anios,filas,rho_conteo_pob,rho_tasa_pob,pct_valor_modal,control_publicacion
+i01,ACESS,Permisos de funcionamiento,personas_no,4,878,0.802,-0.042,5.719,False
+i02,CJ,Causas judiciales,personas_no,8,1320,0.83,-0.818,2.727,False
+i03,CONADIS,Registro nacional de discapacidades,personas,1,219,0.879,-0.78,1.37,False
+i04,RC,Base transaccional SIR,personas_no,1,163,0.735,-0.823,5.521,False
+i05,RC,Certificados en agencias,personas_no,1,163,0.824,-0.864,1.84,False
+i06,ECU911,Emergencias,personas_no,1,220,0.889,0.145,1.364,False
+i07,IESS,Encuesta Seguro Social Campesino,personas_no,6,1286,0.011,-0.959,98.598,True
+i08,INEC,Siniestros de tránsito,personas_no,1,173,0.77,0.211,6.358,False
+i09,INEVAL,Evaluación SEIN,personas_no,2,202,0.591,-0.604,16.858,False
+i10,INEVAL,Evaluación Ser Estudiante,personas_no,3,469,0.641,-0.413,12.0,False
+i11,MAATE,Focos de calor,personas_no,1,192,0.297,-0.26,7.292,False
+i12,MAATE,Superficie afectada por incendios,personas_no,1,131,0.112,-0.489,2.29,False
+i13,MAATE,Superficie bajo conservación,personas_no,2,376,0.236,-0.604,5.585,False
+i14,MAATE,Volumen forestal destino final,personas_no,3,443,0.644,0.081,3.378,False
+i15,MAATE,Volumen forestal unidades móviles,personas_no,3,353,0.516,-0.111,16.26,False
+i16,MCYP,RUAC artistas y gestores,personas,5,1019,0.706,0.172,8.333,False
+i17,MDH,Usuarios de unidades de atención,personas,5,1105,0.621,-0.374,2.262,False
+i18,MDT,Socio Empleo,personas,4,884,0.391,-0.732,7.466,False
+i19,MINTUR,Catastro turístico,personas_no,7,802,0.462,-0.461,28.947,False
+i20,MPCEIP,Inspección de control posterior,personas_no,4,304,0.555,-0.206,6.552,False
+i21,MREMH,Movilidad humana: vulnerabilidades,personas,3,612,0.578,-0.166,6.22,False
+i22,PRESIDENCIA,Atención ciudadana,personas,4,708,0.719,-0.019,16.315,False
+i23,SDH,Registros de atención,personas,2,413,0.56,-0.068,4.122,False
+i24,SENESCYT,Oferta académica de IES,personas_no,1,132,0.706,0.282,7.576,False
+i25,SPPAT,Beneficiarios gastos funerarios,personas,4,560,0.66,-0.222,19.015,False
+i26,SPPAT,Beneficiarios por fallecimiento,personas,4,586,0.651,-0.146,8.824,False
+i27,SPPAT,Fallecidos en accidentes de tránsito,personas,3,507,0.817,-0.052,16.667,False
+i28,SRI,Emisores de comprobantes electrónicos,personas_no,2,439,0.841,0.067,4.099,False
+i29,SRI,Ventas y compras,personas_no,8,1768,0.612,-0.974,5.204,False
+i30,STECSDI,Gestantes en programas MIES,personas,2,435,0.907,-0.022,2.07,False
+i31,STECSDI,Menores de 24 meses con alerta,personas,2,436,0.907,-0.0,1.606,False

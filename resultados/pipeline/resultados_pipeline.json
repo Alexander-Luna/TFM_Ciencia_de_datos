@@ -1,0 +1,5349 @@
+{
+ "total": {
+  "archivos": 426,
+  "filas": 5549764,
+  "homologacion": [
+   67.4,
+   98.9
+  ],
+  "completitud_llave": [
+   38.4,
+   98.8
+  ],
+  "periodo": [
+   51.2,
+   99.9
+  ],
+  "R1": [
+   57.8,
+   98.7
+  ],
+  "R3": [
+   41.1,
+   88.9
+  ],
+  "R4": [
+   81.6,
+   99.7
+  ],
+  "consistencia": [
+   60.2,
+   95.8
+  ],
+  "filas_identicas": [
+   977168,
+   17.6
+  ],
+  "marcadores_nulo": [
+   2004440,
+   2.2
+  ]
+ },
+ "archivos_leidos": 1246,
+ "archivos_con_error": 820,
+ "errores": [
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2025_10.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2025_11.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2025_12.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2025_4.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2025_5.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2025_6.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2025_7.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2025_8.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2025_9.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2026_01.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2026_02.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2026_03.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2026_04.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2026_05.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2026_06.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrode-titulos_2026_07.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulo_2023_08.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulo_2023_09.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2023_06.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2023_10.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2023_11.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2023_12.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_01.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_02.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_03.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_04.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_05.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_06.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_07.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_08.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_09.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_10.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_11.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2024_12.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2025_1.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2025_2.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ACESS",
+   "archivo": "acess_registrodetitulos_2025_3.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivo-del-personal-diciembre-2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivo-del-personal-noviembre_2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-agosto.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2022-septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023agosto.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "apg_distributivodelpersonal_2023septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "dd_apg_2021-001-v1.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "distributivo-del-personal-noviembre-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APG",
+   "archivo": "distributivo-del-personal-octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APM",
+   "archivo": "apm_carga_usuario_producto_tiapm_2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APM",
+   "archivo": "apm_carga_usuario_producto_tiapm_2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APM",
+   "archivo": "apm_carga_usuario_producto_tiapm_2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APM",
+   "archivo": "apm_carga_usuario_producto_tiapm_is2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APM",
+   "archivo": "apm_carga_usuario_producto_tiapm_is2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "APM",
+   "archivo": "apm_carga_usuario_producto_tiapm_isem2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "1.-agrocalidad_importacion_cd_2025_dic.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_importacion_cd_2025_sept.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_importacion_cd_2025jun.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_operadores_cd_2025_-sep.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_operadores_cd_2025_dic.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_operadores_cd_2025jun.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_registrooperadores_cd_2025mar.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_registrooperadores_cd_2026_ene-mar.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_reqexp_cd_2025_sep.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_requisitosfitozooexp_cd_2025mar.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_requisitosfitozooexp_cd_2026_ene-mar-2.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_requisitosfitozooexp_cd_2026_ene-mar.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_requisitosfitozooimp_cd_2025mar.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_requisitosfitozooimp_cd_2026_ene-mar.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_requisitosfitozoosanitariosexportacion_cd_2024.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "ARCFIZ",
+   "archivo": "agrocalidad_requisitosfitozoosimp_cd_2024.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "BCE",
+   "archivo": "cuentastrimestralesdesagregadas.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024abr.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024ago.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024ene.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024feb.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024jul.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024jun.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024mar.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024may.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024oct.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._auditoriasinternasygubernamentales_2024sep.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._directorioydistributivo_2024abr.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._directorioydistributivo_2024ago.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._directorioydistributivo_2024feb.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._directorioydistributivo_2024jul.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._directorioydistributivo_2024jun.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._directorioydistributivo_2024mar.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._directorioydistributivo_2024may.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._directorioydistributivo_2024oct.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._directorioydistributivo_2024sep.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._estructuraorganica_2024abr.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._estructuraorganica_2024ago.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._estructuraorganica_2024feb.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._estructuraorganica_2024jul.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._estructuraorganica_2024jun.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._estructuraorganica_2024mar.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._estructuraorganica_2024may.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._estructuraorganica_2024oct.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._estructuraorganica_2024sep.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2024abr.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2024ago.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2024dic.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2024feb.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2024jul.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2024jun.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2024mar.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2024may.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2024sep.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2025abr.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2025ago.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2025dic.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2025ene-2.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2025ene.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2025feb.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2025jul.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2025jun.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2025may.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2026abr.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._facturacionventaenergiamwhydolares_2026marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._funcionariosconlicenciaycomisiondeservicio_2024abr.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._funcionariosconlicenciaycomisiondeservicio_2024ago.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._funcionariosconlicenciaycomisiondeservicio_2024feb.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._funcionariosconlicenciaycomisiondeservicio_2024jul.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._funcionariosconlicenciaycomisiondeservicio_2024jun.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._funcionariosconlicenciaycomisiondeservicio_2024mar.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._funcionariosconlicenciaycomisiondeservicio_2024may.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._funcionariosconlicenciaycomisiondeservicio_2024oct.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._funcionariosconlicenciaycomisiondeservicio_2024sep.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._inventariodeinfraestructuradecnelep_2024nov.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._inventariodeinfraestructuradecnelep_2025jun.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._inventariodeinfraestructuradecnelep_2026jun.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._reclamos_2024dic.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._reclamos_2024sep.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._remuneracionessalariales_2024abr.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._remuneracionessalariales_2024ago.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._remuneracionessalariales_2024feb.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._remuneracionessalariales_2024jul.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._remuneracionessalariales_2024jun.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._remuneracionessalariales_2024mar.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._remuneracionessalariales_2024may.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._remuneracionessalariales_2024oct.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel-ep._remuneracionessalariales_2024sep.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel_infraestructuraelectrica_2022agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel_infraestructuraelectrica_2022diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel_infraestructuraelectrica_2022febrero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel_infraestructuraelectrica_2022marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnel_infraestructuraelectrica_2022noviembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep._directorioydistributivo_2024ene.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep._estructuraorganica_2024ene.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep._funcionariosconlicenciaycomisiondeservicio_2024ene.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep._remuneracionessalariales_2024ene.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2021diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2021octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2021septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2022abril.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2022agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2022enero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2022febrero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2022julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2022junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2022marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_-ejecucionpresupuestariaoperacion_2022mayo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_distributivocorporativo_2021diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_distributivocorporativo_2021octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_distributivocorporativo_2022diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_distributivocorporativo_2022junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_distributivocorporativo_2022marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_distributivocorporativo_2022septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2021diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2021noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2021octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2021septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022abril.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022enero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022febrero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022mayo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022noviembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariainversion_2022septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariaoperacion_2021noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariaoperacion_2022noviembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariaoperacion_2022octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_ejecucionpresupuestariaoperacion_2022septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2021diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2021noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2021octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2021septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022abril.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022enero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022febrero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022mayo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022noviembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2022septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023agosto.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2023septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_facturacion_2024enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2021diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2021noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2021septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2022abril.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2022enero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2022julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2022junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2022mayo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2022octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2022septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2023junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_infraestructuraelectrica_2024junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_lit-pte_2021octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_nuevo_servicio_2021diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_nuevo_servicio_2022diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_nuevo_servicio_2022junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_nuevo_servicio_2022marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_nuevo_servicio_2023marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_nuevoservicio_2022septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_nuevosservicios_2021septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_procesosjudiciales_2021diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_procesosjudiciales_2022diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_procesosjudiciales_2022junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_procesosjudiciales_2022marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_procesosjudiciales_2022septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2021diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2021septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2022diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2022junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2022marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2022septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2023septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2025dic.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2025jsep.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CNEL",
+   "archivo": "cnelep_reclamos_2026jun.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CONADIS",
+   "archivo": "conadis_bonojoaquingallegoslara_2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CONAFIPS",
+   "archivo": "balances-mensuales-2025-conafips.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CONAFIPS",
+   "archivo": "balances-mensuales-desde-enero-a-diciembre-2024-conafips-6-digitos.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CONAFIPS",
+   "archivo": "balances-mensuales-desde-enero-a-junio-2025-conafips-6-digitos.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CONAFIPS",
+   "archivo": "balances-mensuales-hasta-diciembre-2023-conafips-v6d.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CONAFIPS",
+   "archivo": "balances_mensuales_enero_junio_2026_conafips.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CONAFIPS",
+   "archivo": "conafips-balances-2023-julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "CONAFIPS",
+   "archivo": "conafips-balances-2024-julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2021diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2021noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2021octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022agosto.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022diciembre-.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2022septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2023abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2023enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2023febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2023julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2023junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2023marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2023mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EMCOEP",
+   "archivo": "emcoep_informaciondetalentohumano_2023septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2021agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2021diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2021julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2021noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2021octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2021septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022abril.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022enero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022febrero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022mayo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022noviembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2022septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023abril.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023enero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023febrero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023mayo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023noviembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023septiembre-2.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2023septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024abril.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024enero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024febrero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024mayo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024noviembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2024septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2025abril.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2025agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2025enero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2025febrero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2025julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2025junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2025marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "epaep_matrizreportemensualcac_2025mayo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "matriz_reporte_mensual_cacs_abril_2026.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "matriz_reporte_mensual_cacs_diciembre_2025.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "matriz_reporte_mensual_cacs_enero_2026.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "matriz_reporte_mensual_cacs_febrero_2026.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "matriz_reporte_mensual_cacs_junio_2026.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "matriz_reporte_mensual_cacs_marzo_2026.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "matriz_reporte_mensual_cacs_mayo_2026.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "EPA",
+   "archivo": "matriz_reporte_mensual_cacs_septiembre_2025.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-octubre-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficarios-y-montos-pagados-del-seguro-de-desempleo-marzo-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiario-parte-fija-mayo-2025.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-desempleo-enero-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-desempleo-marzo-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-desempleo-septiembre-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-monto-pagado-diciembre-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-diciembre-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-enero-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-noviembre-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-abril-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-abril-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-agosto-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-diciembre-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-enero-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-febrero-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-febrero-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-febrero-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-julio-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-junio-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-junio-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-marzo-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-mayo-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-mayo-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-noviembre-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-octubre-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiarios-y-montos-pagados-del-seguro-de-desempleo-septiembre-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiariosdesempleofebrero2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiariosdesempleojulio2026-.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiariosdesempleojunio2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiariosdesempleonoviembre2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiariosdesempleooctubre2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "beneficiariosdesempleoseptiembre2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "dd_iess_ssc-001-v1.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-2024-agosto-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-2024-noviembre-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-2025-agosto-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-2025-julio-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-2025-junio-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-2025-septimbre-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-abril-2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-diciembre-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-enero-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-enero_2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-febrero-2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-julio-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-julio-2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-junio-2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-marzo-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-marzo-2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-mayo-2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-noviembre-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-octubre-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-octubre-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "monto-y-beneficiarios-septiembre-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-11-2.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-11.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-agosto-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-diciembre-2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-febrero-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-julio-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-octubre-2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-a-septiembre-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-abril-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-enero-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-marzo-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-del-seguro-de-desempleo-mayo-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "numero-de-beneficiarios-y-montos-pagados-septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-abril-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-abril-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-abril-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-agosto-2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-agosto-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-diciembre-2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-diciembre-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-diciembre-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-diciembre2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-enero-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-enero-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-enero2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-febrero-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-febrero-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-febrero-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-febrero-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-fijo-julio-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-julio-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-julio-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-julio2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-junio-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-junio-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-junio-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-marzo-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-marzo-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-marzo-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-mayo-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-mayo-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-mayo-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-noviembre-2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-noviembre-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-noviembre-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-octubre-2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-octubre-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-octubre-2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-octubre-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-septiembre-2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-septiembre2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-desempleo-septiembre2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-parte-fija-mayo-2025.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagos-seguro-desempleo-por-provincia.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagosdesempleofijoabril2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagosdesempleofijoagosto2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagosdesempleofijoagosto2024-.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagosdesempleofijodiciembre2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagosdesempleofijoenero2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagosdesempleofijomarzo2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "pagosdesempleofijonoviembre2024-.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "reporte-pagos-seguro-desempleo-por-provincia-julio-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "reporte-pagos-seguro-desempleo-por-provincia-junio-2025.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IESS",
+   "archivo": "reporte-pagos-seguro-desempleo-por-provincia-mayo-2026.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_convenios_2024_tercertrimestre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2023_abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2023_agosto.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2023_diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2023_julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2023_junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2023_mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2023_noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2023_octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2023_septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2024_cuartotrimestre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2024_febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2024_marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2024_segundotrimestre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2025_primertrimestre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosdefomento_2025_segundotrimestre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-agosto.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2022-septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2023-enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2023-febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2023-marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IFCI",
+   "archivo": "ifci_conveniosfomento_2024_enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IIGE",
+   "archivo": "iige004_chachimbiro.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IIGE",
+   "archivo": "iige_datos-de-la-estacion-meteorologica-obtenidos-de-riobamba-fundacion-maquita_2022-2.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "IIGE",
+   "archivo": "iige_datos-de-la-estacion-meteorologica-obtenidos-de-riobamba-fundacion-maquita_2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INAMHI",
+   "archivo": "inamhi-precipitacion-2019diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INAMHI",
+   "archivo": "inamhi-temperaturamedia-2019diciembre-2.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INAMHI",
+   "archivo": "inamhi-temperaturamedia-2019diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "2019_encuesta-estructural-empresaria_tomo-ii_comercio_2019.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "5_bdd_ens2018_f2_lactancia.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "8_bdd_ens2018_f4_fact_riesgo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "ensanut_f11_consumo_partea.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "ensanut_f1_informacion_general.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "ensanut_f1_migracion_internacional.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "ensanut_f1_mortalidad.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "ensanut_f3_lactancia.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "ensanut_f5_fact_riesgo_ninos.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "ensanut_f6_fact_riesgo_adolescentes.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "ensanut_f7_fact_riesgo_mayores.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "ensanut_f8_actividad_fisica.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_divorcios_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_divorcios_2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_divorcios_2023.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_ecv6r_amb_vivienda_2014.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_encuesta-estructural-emprresarial_establecimientos_2019.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_consumidor_2020_diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_consumidor_2020_septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_consumidor_2021_abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_consumidor_2021_enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_consumidor_2021_febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_consumidor_2021_marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_consumidor_2021_mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_persona_2021_abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_persona_2021_enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_persona_2021_febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_persona_2021_marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_persona_2021_mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_personas_2020_septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_vivienda_hogar_2020_diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_enemdu_vivienda_hogar_2020_septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_adnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_afecovid_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_cganc_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_eunac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_fpnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_ftnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_glnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_gpnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_gvnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_oenac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_pcnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_vglnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_vgpnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_vgvnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espac_vmnac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_espnd_modambhogares_2019.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_iaee_agua_2014.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_iaee_aguasresiduales_2014.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_iaee_combustibles_2014.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_iaee_energia_2014.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_iaee_fuentescaptacion_2014.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_iaee_gastos_2014.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_iaee_residuos_2014.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_mod_agroamb_espac_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_multiproposito_calidad_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_multiproposito_confianza_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_multiproposito_educacion_actfisica_tics_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INEC",
+   "archivo": "inec_multiproposito_personas_2020.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_analisis_2021noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_analisis_2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_analisis_2023jun.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_analisis_2024ene.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_analisis_2025ene.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_analisis_2026ene.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_planta_2021noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_planta_2022.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_planta_2023jun.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_plantas_2024ene.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_plantas_2025ene.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INIAP",
+   "archivo": "iniap_plantas_2026ene.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INOCAR",
+   "archivo": "inocar_altura_horaria_predicha_2021diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INOCAR",
+   "archivo": "inocar_altura_horaria_predicha_2022diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INOCAR",
+   "archivo": "inocar_altura_horaria_predicha_2022enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INOCAR",
+   "archivo": "inocar_altura_horaria_predicha_2024abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INOCAR",
+   "archivo": "inocar_altura_horaria_predicha_2024octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "INOCAR",
+   "archivo": "inocar_altura_horaria_predicha_2025noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2023octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2023octubre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2024abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2024abril.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2025abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2025abril.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2025octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2025octubre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2026mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_comercioexterior_2026mayo.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2022junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2022junio.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2023diciembre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2024junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2024junio.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2025mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2025mayo.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2025octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2025octubre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2026junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosagroquimicos_2026junio.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2022junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2022junio.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2024enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2024enero.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2024julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2024julio.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2025mayo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2025mayo.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2025octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2025octubre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2026junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_preciosproductor_2026junio.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_reportecomercioexterior_2022marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MAG",
+   "archivo": "mag_reportecomercioexterior_2022marzo.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MCYP",
+   "archivo": "mcyp_ruac_2023junio.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MDT",
+   "archivo": "mdt_contratosvigentessistemaunicotrabajo_2026agosto.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MDT",
+   "archivo": "mdt_denunciassectorpublico_2026julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MDT",
+   "archivo": "mdt_estrategiasdereconverionlaboral_2026julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2021agosto.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022agosto.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022diciembre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022enero.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022enero.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022febrero.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022febrero.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022marzo.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022noviembre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022octubre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2022septiembre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2023enero.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_ejecuciongastoudafeod_2023febrero.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MEF",
+   "archivo": "mef_presupuestogastospersonaleod_agosto2021.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "1.2_certificados-estatutarios-de-gente-de-mar-y-pesca-emitidas-conjunto-de-datos-2.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "1.2_certificados-estatutarios-de-gente-de-mar-y-pesca-emitidas-conjunto-de-datos.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "2.2_certificados-estatutarios-de-naves-emitidos-conjunto-de-datos-2.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "2.2_certificados-estatutarios-de-naves-emitidos-conjunto-de-datos.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "3.1-zarpes-y-arribos-emitidos-conjunto-de-datos-primer-semestre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "3.1_zarpes-y-arribos-dicc.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "3.2-certificados-estatutarios-de-naves-emitidos-conjunto-de-datos-primer-semestre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "3.2-zarpes-y-arribos-emitidos-conjunto-de-datos-2.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "3.2-zarpes-y-arribos-emitidos-conjunto-de-datos.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "3.3-certificados-estatutarios-de-gente-de-mar-y-pesca-emitidas-conjunto-de-datos-primer-semestre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "5.-visitas-a-museos-conjunto-de-datos-primer-semestre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "5.1_Visitas-a-museos-del-MDN-dicionario.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "5.2_Visitas-a-museos-del-MDN-conjunto-de-datos-2.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "5.2_visitas-a-museos-del-mdn-conjunto-de-datos.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "mdn_certificados_-estatutarios-de-gente-de-mar-y-pesca-emitidas-conjunto_de_datos_-ene-dic-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "mdn_certificados_estatutarios_naves_emitidos_conjunto_de_datos_-ene-dic-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MIDENA",
+   "archivo": "mdn_zarpes_y_arribos_emitidos_conjunto_de_datos_-ene-dic-2024.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "1.-mpceip_categorizacion-mipymes_2024_01.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "1.-mpceip_exportaciones-no-petroleras-por-sector-y-pais_2024_-01.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "10.-mpceip_exportaciones-no-petroleras-por-sector-y-pais_2024_oct.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "2.-mpceip_categorizacion-mipymes_2024_02.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "2.-mpceip_exportaciones-no-petroleras-por-sector-y-pais_2024_-02.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "3.-mpceip_exportaciones-no-petroleras-por-sector-y-pais_2024_-03.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "4.-mpceip_exportaciones-no-petroleras-por-sector-y-pais_2024_-04.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "5.-mpceip_exportaciones-no-petroleras-por-sector-y-pais_2024_-05.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "6_7.-mpceip_exportaciones-no-petroleras-por-sector-y-pais_2024_-06_07.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "8.-mpceip_exportaciones-no-petroleras-por-sector-y-pais_2024_-08.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "9.-mpceip_exportaciones-no-petroleras-por-sector-y-pais_2024_-09.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_categorizacion-mipymes_2022_01.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_categorizacion-mipymes_2022_02.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_categorizacion-mipymes_2022_03.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_categorizacion-mipymes_2022_04.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_categorizacion-mipymes_2023_01.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_categorizacion-mipymes_2023_02.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_categorizacion-mipymes_2023_03.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_categorizacion-mipymes_2023_04.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_03.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_04.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_05.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_06.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_07.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_08.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_09.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_10.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_11.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2022_12.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_01.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_02.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_03.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_04.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_05.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_06.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_07.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_08.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_09.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_10.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_11.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras-por-sector-y-pais_2023_12.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MPCEIP",
+   "archivo": "mpceip_exportaciones-no-petroleras_2022_02.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaactosnotariales_2026junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaapostillaslegalizaciones_2021diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaapostillaslegalizaciones_2022junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaapostillaslegalizaciones_2022marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaapostillaslegalizaciones_2022septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaapostillaslegalizaciones_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaapostillaslegalizaciones_2023septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2021diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2021septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2022diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2022junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2022marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2022septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2023abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2023junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2023septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2024diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2024junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2024marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2024septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2025diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2025junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2025marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2025septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumananaturalizaciones_2026junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2023abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2023junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2023septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2024diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2024junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2024marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2024septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2025diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2025junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2025marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2025septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanaordenescedulacion_2026junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanarefugiadosanuales_2024marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanarefugiadosanuales_2025marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanarefugiadosanuales_2026marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanarrefugiadosanuales_2023abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2023abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2023junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2023septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2024diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2024junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2024marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2024septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2025diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2025junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2025marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2025septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanasolicitudrefugio_2026junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2021diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2021septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2022diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2022junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2022marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2022septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2023abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2023diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2023junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2023septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2024diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2024junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2024marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2024septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2025diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2025junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2025marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2025septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_movilidadhumanavisas_2026junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_pasaporteemergencia_2025diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_pasaporteemergencia_2025junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "MREMH",
+   "archivo": "mremh_pasaporteemergencia_2026junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "PRESIDENCIA",
+   "archivo": "pre_reporteatencionciudadanajunioagosto_2021agosto.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SDH",
+   "archivo": "sdh-matriz-integral-registro-de-atenciones-julio-diciembre-31.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SECAP",
+   "archivo": "secap_serviciocapacitacioncertificacion_2021octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SECAP",
+   "archivo": "secap_serviciocapacitacioncertificacion_2022diciembre.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SECAP",
+   "archivo": "secap_serviciocapacitacioncertificacion_pda_2021octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SECAP",
+   "archivo": "secap_serviciocapacitacioncertificacion_pda_2022diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SEIBE",
+   "archivo": "seibe_suficiencialinguistica_2022dic.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SEIBE",
+   "archivo": "seibe_suficiencialinguistica_2022junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-datos-catastro-organizaciones-sociales_julio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-datos-catastro-organizaciones-sociales_julio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_-febrero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_-febrero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_abril.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_abril.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_enero.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_enero.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_junio.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_junio.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_marzo.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_marzo.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_mayo-.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-de-organizaciones-sociales_mayo-.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_agosto.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_agosto.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_diciembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_diciembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_noviembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_noviembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_octubre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_octubre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_septiembre.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SGDPN",
+   "archivo": "base-de-datos-de-catastro-organizaciones-sociales_septiembre.ods",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SNP",
+   "archivo": "snp-datos_pnd-20-07-2023.xlsx",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SRI",
+   "archivo": "SRI_CATASTRO_AGENTES_RETENCION.csv",
+   "error": "sin columna canton"
+  },
+  {
+   "institucion": "SRI",
+   "archivo": "SRI_CONTRI_AUTO_OFICIO_COMP_ELECT_2023.csv",
+   "error": "sin columna canton"
+  }
+ ],
+ "por_institucion": [
+  {
+   "archivos": 37,
+   "filas": 94656,
+   "homologacion": [
+    93.9,
+    100.0
+   ],
+   "completitud_llave": [
+    93.4,
+    100.0
+   ],
+   "periodo": [
+    99.5,
+    100.0
+   ],
+   "R1": [
+    82.1,
+    100.0
+   ],
+   "R3": [
+    99.5,
+    100.0
+   ],
+   "R4": [
+    null,
+    null
+   ],
+   "consistencia": [
+    90.8,
+    100.0
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    1549,
+    0.1
+   ],
+   "institucion": "ACESS",
+   "mejora_homologacion": 37,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 21,
+   "filas": 1885,
+   "homologacion": [
+    0.0,
+    97.8
+   ],
+   "completitud_llave": [
+    0.0,
+    97.8
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    null,
+    null
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    98.9,
+    99.9
+   ],
+   "consistencia": [
+    49.4,
+    100.0
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    1556,
+    9.3
+   ],
+   "institucion": "APG",
+   "mejora_homologacion": 21,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 1,
+   "filas": 259415,
+   "homologacion": [
+    80.1,
+    99.5
+   ],
+   "completitud_llave": [
+    80.1,
+    99.5
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    58.4,
+    99.5
+   ],
+   "R3": [
+    71.9,
+    71.9
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    76.8,
+    90.5
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    4,
+    0.0
+   ],
+   "institucion": "CJ",
+   "mejora_homologacion": 1,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 1,
+   "filas": 113203,
+   "homologacion": [
+    87.4,
+    99.4
+   ],
+   "completitud_llave": [
+    0.0,
+    99.4
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    65.6,
+    99.3
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    55.2,
+    99.8
+   ],
+   "filas_identicas": [
+    810,
+    0.7
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "CONADIS",
+   "mejora_homologacion": 1,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 4,
+   "filas": 166769,
+   "homologacion": [
+    77.8,
+    99.5
+   ],
+   "completitud_llave": [
+    77.8,
+    99.5
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    75.3,
+    99.5
+   ],
+   "R3": [
+    100.0,
+    100.0
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    91.8,
+    99.8
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "DIGERCIC",
+   "mejora_homologacion": 4,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 2,
+   "filas": 559737,
+   "homologacion": [
+    70.9,
+    99.5
+   ],
+   "completitud_llave": [
+    70.9,
+    99.5
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    56.8,
+    99.6
+   ],
+   "R3": [
+    100.0,
+    100.0
+   ],
+   "R4": [
+    null,
+    null
+   ],
+   "consistencia": [
+    78.4,
+    99.8
+   ],
+   "filas_identicas": [
+    367097,
+    65.6
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "ECU911",
+   "mejora_homologacion": 2,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 1,
+   "filas": 126699,
+   "homologacion": [
+    0.0,
+    100.0
+   ],
+   "completitud_llave": [
+    0.0,
+    100.0
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    null,
+    null
+   ],
+   "R3": [
+    39.2,
+    39.2
+   ],
+   "R4": [
+    null,
+    null
+   ],
+   "consistencia": [
+    39.2,
+    39.2
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    648924,
+    42.7
+   ],
+   "institucion": "GADPSDT",
+   "mejora_homologacion": 1,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 117,
+   "filas": 479685,
+   "homologacion": [
+    77.2,
+    100.0
+   ],
+   "completitud_llave": [
+    0.0,
+    100.0
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    55.5,
+    100.0
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    99.3,
+    100.0
+   ],
+   "consistencia": [
+    51.6,
+    100.0
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "IESS",
+   "mejora_homologacion": 117,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 1,
+   "filas": 9,
+   "homologacion": [
+    44.4,
+    100.0
+   ],
+   "completitud_llave": [
+    0.0,
+    100.0
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    44.4,
+    100.0
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    null,
+    null
+   ],
+   "consistencia": [
+    22.2,
+    100.0
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "IIGE",
+   "mejora_homologacion": 1,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 2,
+   "filas": 26302,
+   "homologacion": [
+    94.0,
+    100.0
+   ],
+   "completitud_llave": [
+    0.0,
+    100.0
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    94.0,
+    100.0
+   ],
+   "R3": [
+    0.0,
+    93.5
+   ],
+   "R4": [
+    99.6,
+    99.6
+   ],
+   "consistencia": [
+    64.5,
+    97.7
+   ],
+   "filas_identicas": [
+    818,
+    3.1
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "INEC",
+   "mejora_homologacion": 1,
+   "igual_homologacion": 1,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 8,
+   "filas": 158644,
+   "homologacion": [
+    99.8,
+    99.8
+   ],
+   "completitud_llave": [
+    0.0,
+    99.8
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    99.8,
+    99.8
+   ],
+   "R3": [
+    0.0,
+    69.5
+   ],
+   "R4": [
+    84.7,
+    98.8
+   ],
+   "consistencia": [
+    61.5,
+    89.4
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    317,
+    0.0
+   ],
+   "institucion": "INEVAL",
+   "mejora_homologacion": 0,
+   "igual_homologacion": 8,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 35,
+   "filas": 247599,
+   "homologacion": [
+    83.7,
+    99.9
+   ],
+   "completitud_llave": [
+    83.7,
+    99.9
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    83.6,
+    99.9
+   ],
+   "R3": [
+    3.9,
+    3.9
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    62.5,
+    67.9
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    3,
+    0.0
+   ],
+   "institucion": "INPC",
+   "mejora_homologacion": 35,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 15,
+   "filas": 491846,
+   "homologacion": [
+    97.5,
+    100.0
+   ],
+   "completitud_llave": [
+    92.7,
+    100.0
+   ],
+   "periodo": [
+    95.2,
+    100.0
+   ],
+   "R1": [
+    91.4,
+    100.0
+   ],
+   "R3": [
+    95.2,
+    100.0
+   ],
+   "R4": [
+    68.2,
+    99.2
+   ],
+   "consistencia": [
+    84.9,
+    99.7
+   ],
+   "filas_identicas": [
+    87883,
+    17.9
+   ],
+   "marcadores_nulo": [
+    67633,
+    0.8
+   ],
+   "institucion": "MAATE",
+   "mejora_homologacion": 3,
+   "igual_homologacion": 12,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 77,
+   "filas": 663089,
+   "homologacion": [
+    4.6,
+    97.7
+   ],
+   "completitud_llave": [
+    4.6,
+    97.7
+   ],
+   "periodo": [
+    4.6,
+    100.0
+   ],
+   "R1": [
+    4.6,
+    97.5
+   ],
+   "R3": [
+    4.6,
+    100.0
+   ],
+   "R4": [
+    99.8,
+    99.8
+   ],
+   "consistencia": [
+    36.3,
+    99.1
+   ],
+   "filas_identicas": [
+    1771,
+    0.3
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "MAG",
+   "mejora_homologacion": 76,
+   "igual_homologacion": 1,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 14,
+   "filas": 312360,
+   "homologacion": [
+    52.1,
+    98.5
+   ],
+   "completitud_llave": [
+    0.0,
+    98.5
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    45.5,
+    98.0
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    48.5,
+    99.3
+   ],
+   "filas_identicas": [
+    41,
+    0.0
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "MCYP",
+   "mejora_homologacion": 14,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 38,
+   "filas": 416970,
+   "homologacion": [
+    80.2,
+    100.0
+   ],
+   "completitud_llave": [
+    0.0,
+    100.0
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    80.2,
+    100.0
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    98.1,
+    100.0
+   ],
+   "consistencia": [
+    59.4,
+    100.0
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    2526,
+    0.0
+   ],
+   "institucion": "MDH",
+   "mejora_homologacion": 16,
+   "igual_homologacion": 22,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 3,
+   "filas": 71324,
+   "homologacion": [
+    70.2,
+    99.7
+   ],
+   "completitud_llave": [
+    70.2,
+    99.7
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    56.2,
+    99.7
+   ],
+   "R3": [
+    100.0,
+    100.0
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    85.4,
+    99.9
+   ],
+   "filas_identicas": [
+    47227,
+    66.2
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "MDT",
+   "mejora_homologacion": 3,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 4,
+   "filas": 28536,
+   "homologacion": [
+    77.2,
+    100.0
+   ],
+   "completitud_llave": [
+    53.9,
+    73.0
+   ],
+   "periodo": [
+    73.0,
+    73.0
+   ],
+   "R1": [
+    48.5,
+    97.5
+   ],
+   "R3": [
+    73.0,
+    73.0
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    73.8,
+    90.2
+   ],
+   "filas_identicas": [
+    23889,
+    83.7
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "MIDENA",
+   "mejora_homologacion": 3,
+   "igual_homologacion": 1,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 1,
+   "filas": 30051,
+   "homologacion": [
+    55.8,
+    100.0
+   ],
+   "completitud_llave": [
+    55.8,
+    100.0
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    55.8,
+    100.0
+   ],
+   "R3": [
+    61.2,
+    61.2
+   ],
+   "R4": [
+    null,
+    null
+   ],
+   "consistencia": [
+    58.5,
+    80.6
+   ],
+   "filas_identicas": [
+    8,
+    0.0
+   ],
+   "marcadores_nulo": [
+    40,
+    0.0
+   ],
+   "institucion": "MINTUR",
+   "mejora_homologacion": 1,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 7,
+   "filas": 104439,
+   "homologacion": [
+    51.4,
+    99.9
+   ],
+   "completitud_llave": [
+    51.4,
+    99.9
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    48.1,
+    99.9
+   ],
+   "R3": [
+    100.0,
+    100.0
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    82.7,
+    100.0
+   ],
+   "filas_identicas": [
+    8,
+    0.0
+   ],
+   "marcadores_nulo": [
+    209906,
+    9.6
+   ],
+   "institucion": "MPCEIP",
+   "mejora_homologacion": 7,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 5,
+   "filas": 47606,
+   "homologacion": [
+    70.8,
+    94.4
+   ],
+   "completitud_llave": [
+    0.0,
+    94.4
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    62.0,
+    92.5
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    null,
+    null
+   ],
+   "consistencia": [
+    31.0,
+    96.2
+   ],
+   "filas_identicas": [
+    32437,
+    68.1
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "MREMH",
+   "mejora_homologacion": 5,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 7,
+   "filas": 37067,
+   "homologacion": [
+    95.4,
+    99.6
+   ],
+   "completitud_llave": [
+    95.4,
+    99.6
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    91.8,
+    99.1
+   ],
+   "R3": [
+    100.0,
+    100.0
+   ],
+   "R4": [
+    null,
+    null
+   ],
+   "consistencia": [
+    95.9,
+    99.6
+   ],
+   "filas_identicas": [
+    24021,
+    64.8
+   ],
+   "marcadores_nulo": [
+    21,
+    0.0
+   ],
+   "institucion": "PRESIDENCIA",
+   "mejora_homologacion": 7,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 2,
+   "filas": 70667,
+   "homologacion": [
+    61.9,
+    99.7
+   ],
+   "completitud_llave": [
+    0.0,
+    99.7
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    49.9,
+    99.7
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    99.1,
+    100.0
+   ],
+   "consistencia": [
+    49.7,
+    99.9
+   ],
+   "filas_identicas": [
+    15277,
+    21.6
+   ],
+   "marcadores_nulo": [
+    1071682,
+    34.5
+   ],
+   "institucion": "SDH",
+   "mejora_homologacion": 2,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 1,
+   "filas": 20045,
+   "homologacion": [
+    68.7,
+    99.7
+   ],
+   "completitud_llave": [
+    0.0,
+    99.7
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    68.2,
+    99.1
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    null,
+    null
+   ],
+   "consistencia": [
+    34.1,
+    99.6
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    1,
+    0.0
+   ],
+   "institucion": "SENESCYT",
+   "mejora_homologacion": 1,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 3,
+   "filas": 57024,
+   "homologacion": [
+    0.0,
+    99.8
+   ],
+   "completitud_llave": [
+    0.0,
+    99.8
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    0.0,
+    99.7
+   ],
+   "R3": [
+    51.4,
+    51.4
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    50.5,
+    83.7
+   ],
+   "filas_identicas": [
+    68,
+    0.1
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "SPPAT",
+   "mejora_homologacion": 3,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 13,
+   "filas": 565921,
+   "homologacion": [
+    78.4,
+    100.0
+   ],
+   "completitud_llave": [
+    78.4,
+    100.0
+   ],
+   "periodo": [
+    100.0,
+    100.0
+   ],
+   "R1": [
+    60.1,
+    99.9
+   ],
+   "R3": [
+    76.7,
+    76.7
+   ],
+   "R4": [
+    7.3,
+    100.0
+   ],
+   "consistencia": [
+    48.0,
+    92.2
+   ],
+   "filas_identicas": [
+    0,
+    0.0
+   ],
+   "marcadores_nulo": [
+    278,
+    0.0
+   ],
+   "institucion": "SRI",
+   "mejora_homologacion": 13,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  },
+  {
+   "archivos": 6,
+   "filas": 398216,
+   "homologacion": [
+    84.3,
+    92.1
+   ],
+   "completitud_llave": [
+    0.0,
+    92.1
+   ],
+   "periodo": [
+    0.0,
+    100.0
+   ],
+   "R1": [
+    59.6,
+    92.1
+   ],
+   "R3": [
+    0.0,
+    100.0
+   ],
+   "R4": [
+    100.0,
+    100.0
+   ],
+   "consistencia": [
+    53.2,
+    97.4
+   ],
+   "filas_identicas": [
+    375813,
+    94.4
+   ],
+   "marcadores_nulo": [
+    0,
+    0.0
+   ],
+   "institucion": "STECSDI",
+   "mejora_homologacion": 6,
+   "igual_homologacion": 0,
+   "empeora_homologacion": 0
+  }
+ ],
+ "consolidada": {
+  "filas": 20320,
+  "instituciones": 27,
+  "conjuntos": 70,
+  "cantones": 221,
+  "llave_unica": true
+ },
+ "idempotencia": {
+  "archivos_comparados": 432,
+  "diferentes": 0,
+  "ejemplos": [],
+  "idempotente": true
+ }
+}

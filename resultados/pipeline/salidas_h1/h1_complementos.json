@@ -1,0 +1,58 @@
+{
+ "valores_distintos_por_paso": [
+  {
+   "paso": "alias",
+   "valores_distintos": 89,
+   "filas": 470424
+  },
+  {
+   "paso": "cabecera",
+   "valores_distintos": 52,
+   "filas": 9862
+  },
+  {
+   "paso": "codigo",
+   "valores_distintos": 978,
+   "filas": 1102726
+  },
+  {
+   "paso": "nombre",
+   "valores_distintos": 4070,
+   "filas": 3892412
+  },
+  {
+   "paso": "nulo",
+   "valores_distintos": 53,
+   "filas": 1099
+  },
+  {
+   "paso": "similitud",
+   "valores_distintos": 44,
+   "filas": 13278
+  },
+  {
+   "paso": "sin_resolver",
+   "valores_distintos": 139,
+   "filas": 59963
+  }
+ ],
+ "completitud_llave_sin_anio_inferido": 51.1,
+ "completitud_llave_con_inferencia": 98.8,
+ "completitud_antes": 38.4,
+ "parroquia": {
+  "instituciones_con_columna": 8,
+  "lista": [
+   "CONADIS",
+   "ECU911",
+   "IIGE",
+   "INEC",
+   "INPC",
+   "MDH",
+   "MINTUR",
+   "SRI"
+  ],
+  "parroquias_publicadas_distintas": 2069,
+  "filas_parroquia_anio_con_2_o_mas_instituciones": 3525,
+  "filas_parroquia_anio_con_4_o_mas_instituciones": 17
+ }
+}

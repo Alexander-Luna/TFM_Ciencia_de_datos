@@ -1,0 +1,43 @@
+{
+ "R2": {
+  "filas": 680039,
+  "antes": 78.0,
+  "despues": 100.0,
+  "archivos": 50,
+  "por_institucion": {
+   "MAATE": {
+    "archivos": 10,
+    "filas": 229057,
+    "antes": 88.1,
+    "despues": 99.9
+   },
+   "MAG": {
+    "archivos": 1,
+    "filas": 30559,
+    "antes": 87.7,
+    "despues": 100.0
+   },
+   "MDH": {
+    "archivos": 38,
+    "filas": 416970,
+    "antes": 71.7,
+    "despues": 100.0
+   },
+   "MIDENA": {
+    "archivos": 1,
+    "filas": 3453,
+    "antes": 76.8,
+    "despues": 100.0
+   }
+  }
+ },
+ "unicidad": {
+  "filas": 5549764,
+  "filas_identicas_en_archivo": 977168,
+  "pct_identicas": 17.6,
+  "archivos_duplicados_de_formato": 38,
+  "filas_duplicadas_entre_archivos": 316265,
+  "pct_duplicacion_antes": 23.3,
+  "pct_duplicacion_despues": 18.7
+ }
+}

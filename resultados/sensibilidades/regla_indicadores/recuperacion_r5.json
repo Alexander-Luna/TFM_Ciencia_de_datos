@@ -1,0 +1,11 @@
+{
+ "canton_periodo": 17,
+ "en_matriz": 17,
+ "m5": 65,
+ "filas": 1309,
+ "recall_S": 0.118,
+ "recall_base": 0.118,
+ "recall_consenso": 0.118,
+ "esperado_al_azar": 0.05,
+ "fuera": []
+}

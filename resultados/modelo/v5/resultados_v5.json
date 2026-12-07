@@ -1,0 +1,248 @@
+{
+ "matriz": [
+  784,
+  9
+ ],
+ "S2": {
+  "par_relacionado": [
+   "STECSDI · Gestantes en programas MIES",
+   "STECSDI · Menores de 24 meses con alerta",
+   0.883
+  ],
+  "filas_con_ambos": 435,
+  "pares_no_relacionados": 8,
+  "mediana_abs_rho": 0.185,
+  "pares_rho_mayor_04": [
+   [
+    "ACESS · Permisos de funcionamiento",
+    "MCYP · RUAC artistas y gestores",
+    0.49
+   ],
+   [
+    "ACESS · Permisos de funcionamiento",
+    "MREMH · Movilidad humana: vulnerabilidades",
+    0.49
+   ],
+   [
+    "MCYP · RUAC artistas y gestores",
+    "MAATE · Volumen forestal destino final",
+    0.46
+   ],
+   [
+    "MAATE · Volumen forestal destino final",
+    "MAATE · Volumen forestal unidades móviles",
+    0.5
+   ],
+   [
+    "STECSDI · Gestantes en programas MIES",
+    "STECSDI · Menores de 24 meses con alerta",
+    0.88
+   ]
+  ],
+  "inyeccion": {
+   "A": {
+    "S_ens": {
+     "recall5": 0.612,
+     "sd": 0.053,
+     "p30": 0.498
+    },
+    "Baseline": {
+     "recall5": 0.683,
+     "sd": 0.053,
+     "p30": 0.555
+    },
+    "dif_S_ens_menos_base": [
+     -0.072,
+     -0.107,
+     -0.038
+    ]
+   },
+   "B_relacionado": {
+    "S_ens": {
+     "recall5": 0.442,
+     "sd": 0.049,
+     "p30": 0.368
+    },
+    "Baseline": {
+     "recall5": 0.225,
+     "sd": 0.066,
+     "p30": 0.153
+    },
+    "dif_S_ens_menos_base": [
+     0.217,
+     0.18,
+     0.252
+    ]
+   },
+   "B_no_relacionado": {
+    "S_ens": {
+     "recall5": 0.448,
+     "sd": 0.07,
+     "p30": 0.37
+    },
+    "Baseline": {
+     "recall5": 0.235,
+     "sd": 0.073,
+     "p30": 0.168
+    },
+    "dif_S_ens_menos_base": [
+     0.213,
+     0.185,
+     0.243
+    ]
+   }
+  }
+ },
+ "S3": {
+  "top_S_ens": 30,
+  "top_baseline": 30,
+  "en_ambas": 14,
+  "casos_distintos": 46,
+  "jaccard": 0.304,
+  "filas_elegibles": 547
+ },
+ "S4_imputacion": {
+  "Media de la columna": {
+   "rmse": 1.022,
+   "sd": 0.026
+  },
+  "Mediana de la columna": {
+   "rmse": 1.026,
+   "sd": 0.028
+  },
+  "Valor nacional (log CL = 0)": {
+   "rmse": 1.261,
+   "sd": 0.053
+  },
+  "KNN k=1": {
+   "rmse": 1.379,
+   "sd": 0.048
+  },
+  "KNN k=5": {
+   "rmse": 1.049,
+   "sd": 0.03
+  },
+  "KNN k=20": {
+   "rmse": 0.964,
+   "sd": 0.018
+  },
+  "KNN k=100": {
+   "rmse": 0.948,
+   "sd": 0.024
+  },
+  "Historia del cantón (mediana otros años)": {
+   "rmse": 0.722,
+   "sd": 0.038
+  }
+ },
+ "S4_generalizacion": {
+  "Filas al azar | MLP": {
+   "f1": [
+    0.311,
+    0.208
+   ],
+   "pr_auc": [
+    0.375,
+    0.212
+   ],
+   "pos_test": 8.0,
+   "folds": 20
+  },
+  "Filas al azar | MLP + L2 (α=0,1)": {
+   "f1": [
+    0.354,
+    0.19
+   ],
+   "pr_auc": [
+    0.418,
+    0.213
+   ],
+   "pos_test": 8.0,
+   "folds": 20
+  },
+  "Filas al azar | Regresión logística": {
+   "f1": [
+    0.174,
+    0.091
+   ],
+   "pr_auc": [
+    0.295,
+    0.174
+   ],
+   "pos_test": 8.0,
+   "folds": 20
+  },
+  "Cantones nuevos | MLP": {
+   "f1": [
+    0.387,
+    0.2
+   ],
+   "pr_auc": [
+    0.475,
+    0.17
+   ],
+   "pos_test": 15.9,
+   "folds": 20
+  },
+  "Cantones nuevos | MLP + L2 (α=0,1)": {
+   "f1": [
+    0.421,
+    0.182
+   ],
+   "pr_auc": [
+    0.506,
+    0.169
+   ],
+   "pos_test": 15.9,
+   "folds": 20
+  },
+  "Cantones nuevos | Regresión logística": {
+   "f1": [
+    0.264,
+    0.118
+   ],
+   "pr_auc": [
+    0.327,
+    0.164
+   ],
+   "pos_test": 15.9,
+   "folds": 20
+  },
+  "Provincias nuevas | MLP": {
+   "f1": [
+    0.259,
+    0.165
+   ],
+   "pr_auc": [
+    0.366,
+    0.136
+   ],
+   "pos_test": 20.0,
+   "folds": 20
+  },
+  "Provincias nuevas | MLP + L2 (α=0,1)": {
+   "f1": [
+    0.324,
+    0.12
+   ],
+   "pr_auc": [
+    0.434,
+    0.136
+   ],
+   "pos_test": 20.0,
+   "folds": 20
+  },
+  "Provincias nuevas | Regresión logística": {
+   "f1": [
+    0.251,
+    0.124
+   ],
+   "pr_auc": [
+    0.287,
+    0.158
+   ],
+   "pos_test": 20.0,
+   "folds": 20
+  }
+ }
+}

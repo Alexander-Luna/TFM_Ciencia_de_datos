@@ -1,0 +1,545 @@
+{
+ "matriz": [
+  784,
+  9
+ ],
+ "par_relacionado": [
+  "i25",
+  "i26",
+  0.883
+ ],
+ "pares_no_rel": 8,
+ "r5_en_matriz": 17,
+ "m5": 39,
+ "azar": 0.05,
+ "tabla": [
+  {
+   "metodo": "S_ens (IF+LOF+OCSVM)",
+   "iny_A": 0.612,
+   "iny_B_relacionado": 0.442,
+   "iny_B_no_relacionado": 0.448,
+   "R5_recall_5pct": 0.176,
+   "jaccard_semillas": 0.865,
+   "jaccard_submuestras": 0.719,
+   "jaccard_sub_min": 0.538,
+   "corr_cobertura": 0.065,
+   "corr_poblacion": 0.092,
+   "jaccard_top30_vs_S_ens": 1.0,
+   "dif_base_A": [
+    -0.072,
+    -0.107,
+    -0.038
+   ],
+   "dif_Sens_A": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dif_base_B_relacionado": [
+    0.217,
+    0.18,
+    0.252
+   ],
+   "dif_Sens_B_relacionado": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "metodo": "Isolation Forest",
+   "iny_A": 0.285,
+   "iny_B_relacionado": 0.195,
+   "iny_B_no_relacionado": 0.255,
+   "R5_recall_5pct": 0.059,
+   "jaccard_semillas": 0.769,
+   "jaccard_submuestras": 0.808,
+   "jaccard_sub_min": 0.667,
+   "corr_cobertura": 0.089,
+   "corr_poblacion": 0.154,
+   "jaccard_top30_vs_S_ens": 0.364,
+   "dif_base_A": [
+    -0.398,
+    -0.43,
+    -0.368
+   ],
+   "dif_Sens_A": [
+    -0.327,
+    -0.355,
+    -0.298
+   ],
+   "dif_base_B_relacionado": [
+    -0.03,
+    -0.068,
+    0.012
+   ],
+   "dif_Sens_B_relacionado": [
+    -0.247,
+    -0.277,
+    -0.218
+   ]
+  },
+  {
+   "metodo": "LOF",
+   "iny_A": 0.838,
+   "iny_B_relacionado": 0.77,
+   "iny_B_no_relacionado": 0.467,
+   "R5_recall_5pct": 0.176,
+   "jaccard_semillas": 1.0,
+   "jaccard_submuestras": 0.713,
+   "jaccard_sub_min": 0.622,
+   "corr_cobertura": 0.023,
+   "corr_poblacion": 0.027,
+   "jaccard_top30_vs_S_ens": 0.463,
+   "dif_base_A": [
+    0.155,
+    0.128,
+    0.183
+   ],
+   "dif_Sens_A": [
+    0.227,
+    0.198,
+    0.255
+   ],
+   "dif_base_B_relacionado": [
+    0.545,
+    0.518,
+    0.573
+   ],
+   "dif_Sens_B_relacionado": [
+    0.328,
+    0.308,
+    0.348
+   ]
+  },
+  {
+   "metodo": "One-Class SVM",
+   "iny_A": 0.542,
+   "iny_B_relacionado": 0.315,
+   "iny_B_no_relacionado": 0.4,
+   "R5_recall_5pct": 0.059,
+   "jaccard_semillas": 1.0,
+   "jaccard_submuestras": 0.456,
+   "jaccard_sub_min": 0.364,
+   "corr_cobertura": 0.057,
+   "corr_poblacion": 0.084,
+   "jaccard_top30_vs_S_ens": 0.429,
+   "dif_base_A": [
+    -0.142,
+    -0.173,
+    -0.112
+   ],
+   "dif_Sens_A": [
+    -0.07,
+    -0.097,
+    -0.042
+   ],
+   "dif_base_B_relacionado": [
+    0.09,
+    0.05,
+    0.128
+   ],
+   "dif_Sens_B_relacionado": [
+    -0.127,
+    -0.153,
+    -0.098
+   ]
+  },
+  {
+   "metodo": "KNN (distancia media, k=20)",
+   "iny_A": 0.712,
+   "iny_B_relacionado": 0.578,
+   "iny_B_no_relacionado": 0.462,
+   "R5_recall_5pct": 0.235,
+   "jaccard_semillas": 1.0,
+   "jaccard_submuestras": 0.764,
+   "jaccard_sub_min": 0.622,
+   "corr_cobertura": 0.099,
+   "corr_poblacion": 0.128,
+   "jaccard_top30_vs_S_ens": 0.538,
+   "dif_base_A": [
+    0.028,
+    0.007,
+    0.048
+   ],
+   "dif_Sens_A": [
+    0.1,
+    0.078,
+    0.123
+   ],
+   "dif_base_B_relacionado": [
+    0.353,
+    0.33,
+    0.378
+   ],
+   "dif_Sens_B_relacionado": [
+    0.137,
+    0.112,
+    0.162
+   ]
+  },
+  {
+   "metodo": "HBOS",
+   "iny_A": 0.153,
+   "iny_B_relacionado": 0.148,
+   "iny_B_no_relacionado": 0.16,
+   "R5_recall_5pct": 0.059,
+   "jaccard_semillas": 1.0,
+   "jaccard_submuestras": 0.804,
+   "jaccard_sub_min": 0.667,
+   "corr_cobertura": 0.144,
+   "corr_poblacion": 0.325,
+   "jaccard_top30_vs_S_ens": 0.224,
+   "dif_base_A": [
+    -0.53,
+    -0.563,
+    -0.497
+   ],
+   "dif_Sens_A": [
+    -0.458,
+    -0.487,
+    -0.43
+   ],
+   "dif_base_B_relacionado": [
+    -0.077,
+    -0.11,
+    -0.042
+   ],
+   "dif_Sens_B_relacionado": [
+    -0.293,
+    -0.317,
+    -0.272
+   ]
+  },
+  {
+   "metodo": "ECOD",
+   "iny_A": 0.193,
+   "iny_B_relacionado": 0.127,
+   "iny_B_no_relacionado": 0.198,
+   "R5_recall_5pct": 0.118,
+   "jaccard_semillas": 1.0,
+   "jaccard_submuestras": 0.897,
+   "jaccard_sub_min": 0.765,
+   "corr_cobertura": 0.116,
+   "corr_poblacion": 0.232,
+   "jaccard_top30_vs_S_ens": 0.304,
+   "dif_base_A": [
+    -0.49,
+    -0.525,
+    -0.455
+   ],
+   "dif_Sens_A": [
+    -0.418,
+    -0.443,
+    -0.393
+   ],
+   "dif_base_B_relacionado": [
+    -0.098,
+    -0.137,
+    -0.053
+   ],
+   "dif_Sens_B_relacionado": [
+    -0.315,
+    -0.343,
+    -0.285
+   ]
+  },
+  {
+   "metodo": "COPOD",
+   "iny_A": 0.205,
+   "iny_B_relacionado": 0.11,
+   "iny_B_no_relacionado": 0.182,
+   "R5_recall_5pct": 0.118,
+   "jaccard_semillas": 1.0,
+   "jaccard_submuestras": 0.832,
+   "jaccard_sub_min": 0.579,
+   "corr_cobertura": 0.07,
+   "corr_poblacion": 0.247,
+   "jaccard_top30_vs_S_ens": 0.304,
+   "dif_base_A": [
+    -0.478,
+    -0.507,
+    -0.447
+   ],
+   "dif_Sens_A": [
+    -0.407,
+    -0.437,
+    -0.377
+   ],
+   "dif_base_B_relacionado": [
+    -0.115,
+    -0.147,
+    -0.08
+   ],
+   "dif_Sens_B_relacionado": [
+    -0.332,
+    -0.357,
+    -0.308
+   ]
+  },
+  {
+   "metodo": "Mahalanobis robusta (MCD)",
+   "iny_A": 0.613,
+   "iny_B_relacionado": 0.988,
+   "iny_B_no_relacionado": 0.333,
+   "R5_recall_5pct": 0.235,
+   "jaccard_semillas": 0.891,
+   "jaccard_submuestras": 0.826,
+   "jaccard_sub_min": 0.667,
+   "corr_cobertura": 0.011,
+   "corr_poblacion": 0.009,
+   "jaccard_top30_vs_S_ens": 0.277,
+   "dif_base_A": [
+    -0.07,
+    -0.095,
+    -0.043
+   ],
+   "dif_Sens_A": [
+    0.002,
+    -0.027,
+    0.028
+   ],
+   "dif_base_B_relacionado": [
+    0.763,
+    0.728,
+    0.795
+   ],
+   "dif_Sens_B_relacionado": [
+    0.547,
+    0.522,
+    0.57
+   ]
+  },
+  {
+   "metodo": "PCA (error de reconstrucción)",
+   "iny_A": 0.687,
+   "iny_B_relacionado": 0.92,
+   "iny_B_no_relacionado": 0.252,
+   "R5_recall_5pct": 0.059,
+   "jaccard_semillas": 1.0,
+   "jaccard_submuestras": 0.883,
+   "jaccard_sub_min": 0.765,
+   "corr_cobertura": -0.084,
+   "corr_poblacion": -0.177,
+   "jaccard_top30_vs_S_ens": 0.224,
+   "dif_base_A": [
+    0.003,
+    -0.038,
+    0.045
+   ],
+   "dif_Sens_A": [
+    0.075,
+    0.028,
+    0.118
+   ],
+   "dif_base_B_relacionado": [
+    0.695,
+    0.665,
+    0.725
+   ],
+   "dif_Sens_B_relacionado": [
+    0.478,
+    0.458,
+    0.498
+   ]
+  },
+  {
+   "metodo": "Mezcla gaussiana (GMM)",
+   "iny_A": 0.785,
+   "iny_B_relacionado": 0.5,
+   "iny_B_no_relacionado": 0.507,
+   "R5_recall_5pct": 0.176,
+   "jaccard_semillas": 0.517,
+   "jaccard_submuestras": 0.428,
+   "jaccard_sub_min": 0.304,
+   "corr_cobertura": 0.056,
+   "corr_poblacion": 0.001,
+   "jaccard_top30_vs_S_ens": 0.364,
+   "dif_base_A": [
+    0.102,
+    0.073,
+    0.128
+   ],
+   "dif_Sens_A": [
+    0.173,
+    0.145,
+    0.203
+   ],
+   "dif_base_B_relacionado": [
+    0.275,
+    0.235,
+    0.308
+   ],
+   "dif_Sens_B_relacionado": [
+    0.058,
+    0.028,
+    0.088
+   ]
+  },
+  {
+   "metodo": "Autoencoder (MLP 6-3-6)",
+   "iny_A": 0.748,
+   "iny_B_relacionado": 0.585,
+   "iny_B_no_relacionado": 0.393,
+   "R5_recall_5pct": 0.118,
+   "jaccard_semillas": 0.428,
+   "jaccard_submuestras": 0.806,
+   "jaccard_sub_min": 0.579,
+   "corr_cobertura": -0.02,
+   "corr_poblacion": -0.118,
+   "jaccard_top30_vs_S_ens": 0.364,
+   "dif_base_A": [
+    0.065,
+    0.037,
+    0.095
+   ],
+   "dif_Sens_A": [
+    0.137,
+    0.1,
+    0.173
+   ],
+   "dif_base_B_relacionado": [
+    0.36,
+    0.325,
+    0.395
+   ],
+   "dif_Sens_B_relacionado": [
+    0.143,
+    0.117,
+    0.17
+   ]
+  },
+  {
+   "metodo": "S_res (Ridge)",
+   "iny_A": 0.778,
+   "iny_B_relacionado": 0.773,
+   "iny_B_no_relacionado": 0.27,
+   "R5_recall_5pct": 0.176,
+   "jaccard_semillas": 0.911,
+   "jaccard_submuestras": 0.886,
+   "jaccard_sub_min": 0.818,
+   "corr_cobertura": -0.009,
+   "corr_poblacion": -0.101,
+   "jaccard_top30_vs_S_ens": 0.25,
+   "dif_base_A": [
+    0.095,
+    0.07,
+    0.12
+   ],
+   "dif_Sens_A": [
+    0.167,
+    0.133,
+    0.198
+   ],
+   "dif_base_B_relacionado": [
+    0.548,
+    0.52,
+    0.578
+   ],
+   "dif_Sens_B_relacionado": [
+    0.332,
+    0.302,
+    0.36
+   ]
+  },
+  {
+   "metodo": "Baseline max|z|",
+   "iny_A": 0.683,
+   "iny_B_relacionado": 0.225,
+   "iny_B_no_relacionado": 0.235,
+   "R5_recall_5pct": 0.118,
+   "jaccard_semillas": 1.0,
+   "jaccard_submuestras": 0.92,
+   "jaccard_sub_min": 0.818,
+   "corr_cobertura": 0.038,
+   "corr_poblacion": 0.082,
+   "jaccard_top30_vs_S_ens": 0.304,
+   "dif_base_A": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dif_Sens_A": [
+    0.072,
+    0.038,
+    0.107
+   ],
+   "dif_base_B_relacionado": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dif_Sens_B_relacionado": [
+    -0.217,
+    -0.252,
+    -0.18
+   ]
+  },
+  {
+   "metodo": "S_ens + S_res",
+   "iny_A": 0.797,
+   "iny_B_relacionado": 0.645,
+   "iny_B_no_relacionado": 0.435,
+   "R5_recall_5pct": 0.294,
+   "jaccard_semillas": 0.861,
+   "jaccard_submuestras": 0.816,
+   "jaccard_sub_min": 0.714,
+   "corr_cobertura": 0.032,
+   "corr_poblacion": -0.006,
+   "jaccard_top30_vs_S_ens": 0.463,
+   "dif_base_A": [
+    0.113,
+    0.087,
+    0.138
+   ],
+   "dif_Sens_A": [
+    0.185,
+    0.16,
+    0.208
+   ],
+   "dif_base_B_relacionado": [
+    0.42,
+    0.393,
+    0.448
+   ],
+   "dif_Sens_B_relacionado": [
+    0.203,
+    0.183,
+    0.225
+   ]
+  },
+  {
+   "metodo": "S_ens + ECOD",
+   "iny_A": 0.465,
+   "iny_B_relacionado": 0.363,
+   "iny_B_no_relacionado": 0.407,
+   "R5_recall_5pct": 0.118,
+   "jaccard_semillas": 0.936,
+   "jaccard_submuestras": 0.758,
+   "jaccard_sub_min": 0.579,
+   "corr_cobertura": 0.08,
+   "corr_poblacion": 0.132,
+   "jaccard_top30_vs_S_ens": 0.622,
+   "dif_base_A": [
+    -0.218,
+    -0.255,
+    -0.183
+   ],
+   "dif_Sens_A": [
+    -0.147,
+    -0.167,
+    -0.127
+   ],
+   "dif_base_B_relacionado": [
+    0.138,
+    0.098,
+    0.178
+   ],
+   "dif_Sens_B_relacionado": [
+    -0.078,
+    -0.098,
+    -0.055
+   ]
+  }
+ ]
+}

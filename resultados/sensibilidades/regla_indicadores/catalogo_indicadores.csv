@@ -1,0 +1,50 @@
+institucion,serie,tipo,conjuntos,anios,registros,max_cantones,candidato,motivo
+ACESS,permisos-de-funcionamiento,conteo,1,4,94656,221,True,candidato
+APG,distributivo-de-personal,conteo,1,2,1843,2,False,cubre menos del 25 % de los cantones
+CJ,numero-de-causas-ingresadas-resueltas-y-en-tramite-a-nivel-nacional,conteo,1,8,185569,165,True,candidato
+CONADIS,registro-nacional-de-discapacidades,conteo,1,1,112478,219,True,candidato
+DIGERCIC,base_transaccional_sir,conteo,1,1,35013,163,True,candidato
+DIGERCIC,certificado-digital-de-firma-electronica-direccion-general-de-registro-civil,conteo,1,1,14562,30,False,cubre menos del 25 % de los cantones
+DIGERCIC,certificados-en-agencias-de-la-direccion-general-de-registro-civil,conteo,1,1,116385,163,True,candidato
+ECU911,base-de-emergencias,conteo,1,1,557202,220,True,candidato
+GADPSDT,directorio-de-empresas-y-establecimientos-en-la-provincia-de-santo-domingo-de-lo,conteo,1,2,49630,2,False,cubre menos del 25 % de los cantones
+IESS,encuesta-familiar-del-seguro-social-campesino,conteo,1,6,479584,215,True,candidato
+IIGE,registro-de-las-estaciones-metereologicas,conteo,1,1,9,7,False,cubre menos del 25 % de los cantones
+INEC,anuario-estadisticas-transporte-siniestros,conteo,1,1,24595,173,True,candidato
+INEVAL,sein,conteo,1,2,29443,105,True,candidato
+INEVAL,ser-estudiante,conteo,1,3,80618,175,True,candidato
+INPC,patrimonio-cultural-inmaterial,conteo,1,7,9603,42,False,cubre menos del 25 % de los cantones
+MAATE,concentracion-de-dioxido-de-nitrogeno-no2-en-el-aire,medicion,1,1,91326,3,False,no es conteo (medicion)
+MAATE,concentracion-de-dioxido-de-sulfuro-so2-en-el-aire,medicion,1,1,35299,3,False,no es conteo (medicion)
+MAATE,concentracion-de-material-particulado-pm-10-en-el-aire,medicion,1,1,16431,17,False,no es conteo (medicion)
+MAATE,concentracion-de-material-particulado-pm-2-5-en-el-aire,medicion,1,1,30983,2,False,no es conteo (medicion)
+MAATE,concentracion-de-monoxido-de-carbono-en-el-aire,medicion,1,1,88750,2,False,no es conteo (medicion)
+MAATE,focos-de-calor,conteo,1,1,22476,192,True,candidato
+MAATE,superficie-de-cobertura-vegetal-afectada-por-incendios-forestales,conteo,1,1,75376,131,True,candidato
+MAATE,superficie-de-territorio-nacional-bajo-conservacion-o-manejo-ambiental,conteo,1,2,10187,188,True,candidato
+MAATE,volumen-revisado-retenido-destino-final,conteo,1,3,101375,150,True,candidato
+MAATE,volumen-revisado-y-retenido-de-producto-forestal-del-componente-unidades-moviles,conteo,1,3,19529,123,True,candidato
+MAG,precios-monitoreado-de-productos-en-mercados-mayoristas-a-nivel-nacional,precio,1,2,30559,21,False,no es conteo (precio)
+MAG,precios-promedio-mensuales-agroindustrias-correspondientes-a-extractoras-de-acei,precio,1,4,21467,9,False,no es conteo (precio)
+MAG,precios-promedio-mensuales-agroindustrias-en-centros-acopio-y-bodegas-de-granos,precio,1,4,32292,53,False,no es conteo (precio)
+MAG,precios-promedio-mensuales-de-agroindustrias-centros-de-acopio-de-cacao,precio,1,4,170922,67,False,no es conteo (precio)
+MAG,precios-promedio-mensuales-de-agroindustrias-de-molinos-empresariales,precio,1,4,9494,6,False,no es conteo (precio)
+MAG,precios-promedio-mensuales-de-agroindustrias-de-piladoras,precio,1,4,55270,32,False,no es conteo (precio)
+MAG,precios-promedio-mensuales-de-agroindustrias-en-centros-de-acopio-de-cafe,precio,1,4,19254,30,False,no es conteo (precio)
+MCYP,registro-unico-de-artistas-y-gestores-culturales-ruac,conteo,1,5,307682,208,True,candidato
+MDH,usuarios-de-unidades-de-atencion,conteo,14,5,416970,221,True,candidato
+MDT,socio-empleo-registrados-colocados-y-capacitados,conteo,1,4,71111,221,True,candidato
+MIDENA,detalle-de-personas-que-se-encuentran-en-el-servicio-civico-militar-en-el-period,conteo,1,2,20822,23,False,cubre menos del 25 % de los cantones
+MINTUR,catastro-turistico-total,conteo,1,7,18395,148,True,candidato
+MPCEIP,registro-tecnico-de-inspeccion-de-control-posterior,conteo,1,4,104319,120,True,candidato
+MREMH,registro-movilidad-humana-vulnerabilidades,conteo,1,3,44956,209,True,candidato
+PRESIDENCIA,reporte-atencion-ciudadana-julio-agosto,conteo,1,4,36906,194,True,candidato
+SDH,matriz-integral-de-registros-de-atencion,conteo,1,2,70446,210,True,candidato
+SENESCYT,base-de-datos-de-oferta-academica-de-ies,conteo,1,1,19977,132,True,candidato
+SPPAT,beneficiarios-de-la-proteccion-por-gastos-funerarios-sppat,conteo,1,4,6199,164,True,candidato
+SPPAT,beneficiarios-proteccion-fallecimiento-sppat,conteo,1,4,15428,178,True,candidato
+SPPAT,fallecidos-por-accidentes-de-transito-registradas-por-el-sppat,conteo,1,3,7659,173,True,candidato
+SRI,emisores-cel,conteo,2,2,63667,220,True,candidato
+SRI,ventas_compras,conteo,8,8,369986,221,True,candidato
+STECSDI,mujeres-gestantes-pobres-reciben-programas-del-mies-datos-prueba-piloto-infancia,conteo,1,2,126127,218,True,candidato
+STECSDI,ninas-ninos-menores-24-meses-que-tuvieron-alguna-alerta-ministerios-msp-mies-niv,conteo,1,2,240668,218,True,candidato

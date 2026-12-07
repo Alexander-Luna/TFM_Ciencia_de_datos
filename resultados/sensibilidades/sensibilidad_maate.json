@@ -1,0 +1,27 @@
+{
+ "m5_baseline": 39,
+ "top30_en_top5pct_baseline": 13,
+ "top30_max_abs_z_mayor_3": 13,
+ "casos_dominados_por_maate": 11,
+ "sin_MAATE": {
+  "indicadores": 7,
+  "filas": 655,
+  "casos_no_maate_originales": 19,
+  "siguen_en_lista": 14,
+  "jaccard_con_lista_original": 0.364
+ },
+ "solo_destino_final": {
+  "indicadores": 8,
+  "filas": 770,
+  "casos_no_maate_originales": 19,
+  "siguen_en_lista": 14,
+  "jaccard_con_lista_original": 0.429
+ },
+ "solo_unidades_moviles": {
+  "indicadores": 8,
+  "filas": 747,
+  "casos_no_maate_originales": 19,
+  "siguen_en_lista": 16,
+  "jaccard_con_lista_original": 0.622
+ }
+}

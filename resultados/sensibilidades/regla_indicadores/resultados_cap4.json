@@ -1,0 +1,659 @@
+{
+  "top30_max_imputado": 0,
+  "top30_inst_imputado": {},
+  "top30_inst_obs": {
+    "SRI": 10,
+    "MINTUR": 5,
+    "CJ": 4,
+    "SPPAT": 4,
+    "PRESIDENCIA": 3,
+    "ACESS": 2,
+    "MDT": 1,
+    "MDH": 1
+  },
+  "reproduccion": {
+    "v2": [
+      1568,
+      15,
+      52.6
+    ],
+    "v3": [
+      1475,
+      9,
+      69.9
+    ]
+  },
+  "configuracion_elegida": {
+    "ventana": "2019-2026",
+    "umbral_ind": 0.3,
+    "umbral_fila": 0.4,
+    "filas": 1309,
+    "indicadores": 11,
+    "instituciones": 10,
+    "densidad": 61.2,
+    "celdas_obs": 8809,
+    "cumple": true
+  },
+  "n_configuraciones_que_cumplen": 55,
+  "indicadores_contenido": 30,
+  "indicadores_control": [
+    "IESS · Encuesta Seguro Social Campesino"
+  ],
+  "indicadores_elegida": [
+    "ACESS · Permisos de funcionamiento",
+    "CJ · Causas judiciales",
+    "MCYP · RUAC artistas y gestores",
+    "MDH · Usuarios de unidades de atención",
+    "MDT · Socio Empleo",
+    "MINTUR · Catastro turístico",
+    "MREMH · Movilidad humana: vulnerabilidades",
+    "PRESIDENCIA · Atención ciudadana",
+    "SPPAT · Beneficiarios gastos funerarios",
+    "SPPAT · Beneficiarios por fallecimiento",
+    "SRI · Ventas y compras"
+  ],
+  "indicadores_v3_tasas": [
+    "ACESS · Permisos de funcionamiento",
+    "CJ · Causas judiciales",
+    "MCYP · RUAC artistas y gestores",
+    "MDH · Usuarios de unidades de atención",
+    "MDT · Socio Empleo",
+    "MINTUR · Catastro turístico",
+    "PRESIDENCIA · Atención ciudadana",
+    "SRI · Ventas y compras"
+  ],
+  "modelos": {
+    "v3_tasas": {
+      "matriz": [
+        1449,
+        8
+      ],
+      "cantones": 221,
+      "densidad": 68.5,
+      "consenso_2de3": 67,
+      "corr_S_cobertura": 0.157,
+      "corr_S_poblacion": 0.076,
+      "jaccard_semillas": [
+        0.87,
+        0.818
+      ],
+      "jaccard_submuestras": [
+        0.761,
+        0.622
+      ],
+      "jaccard_top30_vs_baseline": 0.395,
+      "filas_elegibles": 1449,
+      "top30_quito_gye_cuenca": 12,
+      "top30_cantones_distintos": 14
+    },
+    "elegida_historia": {
+      "matriz": [
+        1309,
+        11
+      ],
+      "cantones": 221,
+      "densidad": 61.2,
+      "consenso_2de3": 63,
+      "corr_S_cobertura": 0.066,
+      "corr_S_poblacion": -0.023,
+      "jaccard_semillas": [
+        0.872,
+        0.818
+      ],
+      "jaccard_submuestras": [
+        0.776,
+        0.622
+      ],
+      "jaccard_top30_vs_baseline": 0.277,
+      "filas_elegibles": 1309,
+      "top30_quito_gye_cuenca": 7,
+      "top30_cantones_distintos": 16,
+      "top30_dominante_imputado": 9
+    },
+    "elegida_neutra": {
+      "matriz": [
+        1309,
+        11
+      ],
+      "cantones": 221,
+      "densidad": 61.2,
+      "consenso_2de3": 56,
+      "corr_S_cobertura": 0.364,
+      "corr_S_poblacion": -0.08,
+      "jaccard_semillas": [
+        0.922,
+        0.818
+      ],
+      "jaccard_submuestras": [
+        0.789,
+        0.622
+      ],
+      "jaccard_top30_vs_baseline": 0.132,
+      "filas_elegibles": 1309,
+      "top30_quito_gye_cuenca": 10,
+      "top30_cantones_distintos": 18,
+      "top30_dominante_imputado": 0,
+      "jaccard_top30_vs_historia": 0.304
+    },
+    "elegida": {
+      "matriz": [
+        1309,
+        11
+      ],
+      "cantones": 221,
+      "densidad": 61.2,
+      "consenso_2de3": 63,
+      "corr_S_cobertura": 0.066,
+      "corr_S_poblacion": -0.023,
+      "jaccard_semillas": [
+        0.91,
+        0.818
+      ],
+      "jaccard_submuestras": [
+        0.764,
+        0.622
+      ],
+      "jaccard_top30_vs_baseline": 0.224,
+      "filas_elegibles": 907,
+      "top30_quito_gye_cuenca": 10,
+      "top30_cantones_distintos": 17,
+      "top30_dominante_imputado": 0,
+      "jaccard_top30_vs_historia": 0.538
+    }
+  },
+  "inyeccion": {
+    "A": {
+      "S_ens": {
+        "recall5": 0.585,
+        "sd": 0.086,
+        "p30": 0.358
+      },
+      "Baseline": {
+        "recall5": 0.717,
+        "sd": 0.085,
+        "p30": 0.548
+      }
+    },
+    "B": {
+      "S_ens": {
+        "recall5": 0.487,
+        "sd": 0.057,
+        "p30": 0.288
+      },
+      "Baseline": {
+        "recall5": 0.238,
+        "sd": 0.053,
+        "p30": 0.073
+      }
+    }
+  },
+  "r5": {
+    "violaciones_total": 0,
+    "filas_canton_anio": 0,
+    "en_matriz_elegida": 0,
+    "capacidad_umbral": 81,
+    "recall_consenso": null,
+    "recall_top5pct_S": null,
+    "recall_top5pct_base": null
+  },
+  "r5_por_indicador": [
+    {
+      "ind": "i03",
+      "filas": 219,
+      "violaciones": 0,
+      "max_razon": 0.04,
+      "indicador": "CONADIS · Registro nacional de discapacidades"
+    },
+    {
+      "ind": "i16",
+      "filas": 1019,
+      "violaciones": 0,
+      "max_razon": 0.03,
+      "indicador": "MCYP · RUAC artistas y gestores"
+    },
+    {
+      "ind": "i17",
+      "filas": 1105,
+      "violaciones": 0,
+      "max_razon": 0.04,
+      "indicador": "MDH · Usuarios de unidades de atención"
+    },
+    {
+      "ind": "i18",
+      "filas": 884,
+      "violaciones": 0,
+      "max_razon": 0.1,
+      "indicador": "MDT · Socio Empleo"
+    },
+    {
+      "ind": "i21",
+      "filas": 612,
+      "violaciones": 0,
+      "max_razon": 0.01,
+      "indicador": "MREMH · Movilidad humana: vulnerabilidades"
+    },
+    {
+      "ind": "i22",
+      "filas": 708,
+      "violaciones": 0,
+      "max_razon": 0.0,
+      "indicador": "PRESIDENCIA · Atención ciudadana"
+    },
+    {
+      "ind": "i23",
+      "filas": 413,
+      "violaciones": 0,
+      "max_razon": 0.06,
+      "indicador": "SDH · Registros de atención"
+    },
+    {
+      "ind": "i25",
+      "filas": 560,
+      "violaciones": 0,
+      "max_razon": 0.0,
+      "indicador": "SPPAT · Beneficiarios gastos funerarios"
+    },
+    {
+      "ind": "i26",
+      "filas": 586,
+      "violaciones": 0,
+      "max_razon": 0.0,
+      "indicador": "SPPAT · Beneficiarios por fallecimiento"
+    },
+    {
+      "ind": "i27",
+      "filas": 507,
+      "violaciones": 0,
+      "max_razon": 0.0,
+      "indicador": "SPPAT · Fallecidos en accidentes de tránsito"
+    },
+    {
+      "ind": "i30",
+      "filas": 435,
+      "violaciones": 0,
+      "max_razon": 0.02,
+      "indicador": "STECSDI · Gestantes en programas MIES"
+    },
+    {
+      "ind": "i31",
+      "filas": 436,
+      "violaciones": 0,
+      "max_razon": 0.03,
+      "indicador": "STECSDI · Menores de 24 meses con alerta"
+    }
+  ],
+  "diagnostico": [
+    {
+      "id": "i01",
+      "inst": "ACESS",
+      "nombre": "Permisos de funcionamiento",
+      "tipo": "personas_no",
+      "anios": 4,
+      "filas": 878,
+      "rho_conteo_pob": 0.802,
+      "rho_tasa_pob": -0.042,
+      "pct_valor_modal": 5.719,
+      "control_publicacion": false
+    },
+    {
+      "id": "i02",
+      "inst": "CJ",
+      "nombre": "Causas judiciales",
+      "tipo": "personas_no",
+      "anios": 8,
+      "filas": 1320,
+      "rho_conteo_pob": 0.83,
+      "rho_tasa_pob": -0.818,
+      "pct_valor_modal": 2.727,
+      "control_publicacion": false
+    },
+    {
+      "id": "i03",
+      "inst": "CONADIS",
+      "nombre": "Registro nacional de discapacidades",
+      "tipo": "personas",
+      "anios": 1,
+      "filas": 219,
+      "rho_conteo_pob": 0.879,
+      "rho_tasa_pob": -0.78,
+      "pct_valor_modal": 1.37,
+      "control_publicacion": false
+    },
+    {
+      "id": "i04",
+      "inst": "RC",
+      "nombre": "Base transaccional SIR",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 163,
+      "rho_conteo_pob": 0.735,
+      "rho_tasa_pob": -0.823,
+      "pct_valor_modal": 5.521,
+      "control_publicacion": false
+    },
+    {
+      "id": "i05",
+      "inst": "RC",
+      "nombre": "Certificados en agencias",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 163,
+      "rho_conteo_pob": 0.824,
+      "rho_tasa_pob": -0.864,
+      "pct_valor_modal": 1.84,
+      "control_publicacion": false
+    },
+    {
+      "id": "i06",
+      "inst": "ECU911",
+      "nombre": "Emergencias",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 220,
+      "rho_conteo_pob": 0.889,
+      "rho_tasa_pob": 0.145,
+      "pct_valor_modal": 1.364,
+      "control_publicacion": false
+    },
+    {
+      "id": "i07",
+      "inst": "IESS",
+      "nombre": "Encuesta Seguro Social Campesino",
+      "tipo": "personas_no",
+      "anios": 6,
+      "filas": 1286,
+      "rho_conteo_pob": 0.011,
+      "rho_tasa_pob": -0.959,
+      "pct_valor_modal": 98.598,
+      "control_publicacion": true
+    },
+    {
+      "id": "i08",
+      "inst": "INEC",
+      "nombre": "Siniestros de tránsito",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 173,
+      "rho_conteo_pob": 0.77,
+      "rho_tasa_pob": 0.211,
+      "pct_valor_modal": 6.358,
+      "control_publicacion": false
+    },
+    {
+      "id": "i09",
+      "inst": "INEVAL",
+      "nombre": "Evaluación SEIN",
+      "tipo": "personas_no",
+      "anios": 2,
+      "filas": 202,
+      "rho_conteo_pob": 0.591,
+      "rho_tasa_pob": -0.604,
+      "pct_valor_modal": 16.858,
+      "control_publicacion": false
+    },
+    {
+      "id": "i10",
+      "inst": "INEVAL",
+      "nombre": "Evaluación Ser Estudiante",
+      "tipo": "personas_no",
+      "anios": 3,
+      "filas": 469,
+      "rho_conteo_pob": 0.641,
+      "rho_tasa_pob": -0.413,
+      "pct_valor_modal": 12.0,
+      "control_publicacion": false
+    },
+    {
+      "id": "i11",
+      "inst": "MAATE",
+      "nombre": "Focos de calor",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 192,
+      "rho_conteo_pob": 0.297,
+      "rho_tasa_pob": -0.26,
+      "pct_valor_modal": 7.292,
+      "control_publicacion": false
+    },
+    {
+      "id": "i12",
+      "inst": "MAATE",
+      "nombre": "Superficie afectada por incendios",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 131,
+      "rho_conteo_pob": 0.112,
+      "rho_tasa_pob": -0.489,
+      "pct_valor_modal": 2.29,
+      "control_publicacion": false
+    },
+    {
+      "id": "i13",
+      "inst": "MAATE",
+      "nombre": "Superficie bajo conservación",
+      "tipo": "personas_no",
+      "anios": 2,
+      "filas": 376,
+      "rho_conteo_pob": 0.236,
+      "rho_tasa_pob": -0.604,
+      "pct_valor_modal": 5.585,
+      "control_publicacion": false
+    },
+    {
+      "id": "i14",
+      "inst": "MAATE",
+      "nombre": "Volumen forestal destino final",
+      "tipo": "personas_no",
+      "anios": 3,
+      "filas": 443,
+      "rho_conteo_pob": 0.644,
+      "rho_tasa_pob": 0.081,
+      "pct_valor_modal": 3.378,
+      "control_publicacion": false
+    },
+    {
+      "id": "i15",
+      "inst": "MAATE",
+      "nombre": "Volumen forestal unidades móviles",
+      "tipo": "personas_no",
+      "anios": 3,
+      "filas": 353,
+      "rho_conteo_pob": 0.516,
+      "rho_tasa_pob": -0.111,
+      "pct_valor_modal": 16.26,
+      "control_publicacion": false
+    },
+    {
+      "id": "i16",
+      "inst": "MCYP",
+      "nombre": "RUAC artistas y gestores",
+      "tipo": "personas",
+      "anios": 5,
+      "filas": 1019,
+      "rho_conteo_pob": 0.706,
+      "rho_tasa_pob": 0.172,
+      "pct_valor_modal": 8.333,
+      "control_publicacion": false
+    },
+    {
+      "id": "i17",
+      "inst": "MDH",
+      "nombre": "Usuarios de unidades de atención",
+      "tipo": "personas",
+      "anios": 5,
+      "filas": 1105,
+      "rho_conteo_pob": 0.621,
+      "rho_tasa_pob": -0.374,
+      "pct_valor_modal": 2.262,
+      "control_publicacion": false
+    },
+    {
+      "id": "i18",
+      "inst": "MDT",
+      "nombre": "Socio Empleo",
+      "tipo": "personas",
+      "anios": 4,
+      "filas": 884,
+      "rho_conteo_pob": 0.391,
+      "rho_tasa_pob": -0.732,
+      "pct_valor_modal": 7.466,
+      "control_publicacion": false
+    },
+    {
+      "id": "i19",
+      "inst": "MINTUR",
+      "nombre": "Catastro turístico",
+      "tipo": "personas_no",
+      "anios": 7,
+      "filas": 802,
+      "rho_conteo_pob": 0.462,
+      "rho_tasa_pob": -0.461,
+      "pct_valor_modal": 28.947,
+      "control_publicacion": false
+    },
+    {
+      "id": "i20",
+      "inst": "MPCEIP",
+      "nombre": "Inspección de control posterior",
+      "tipo": "personas_no",
+      "anios": 4,
+      "filas": 304,
+      "rho_conteo_pob": 0.555,
+      "rho_tasa_pob": -0.206,
+      "pct_valor_modal": 6.552,
+      "control_publicacion": false
+    },
+    {
+      "id": "i21",
+      "inst": "MREMH",
+      "nombre": "Movilidad humana: vulnerabilidades",
+      "tipo": "personas",
+      "anios": 3,
+      "filas": 612,
+      "rho_conteo_pob": 0.578,
+      "rho_tasa_pob": -0.166,
+      "pct_valor_modal": 6.22,
+      "control_publicacion": false
+    },
+    {
+      "id": "i22",
+      "inst": "PRESIDENCIA",
+      "nombre": "Atención ciudadana",
+      "tipo": "personas",
+      "anios": 4,
+      "filas": 708,
+      "rho_conteo_pob": 0.719,
+      "rho_tasa_pob": -0.019,
+      "pct_valor_modal": 16.315,
+      "control_publicacion": false
+    },
+    {
+      "id": "i23",
+      "inst": "SDH",
+      "nombre": "Registros de atención",
+      "tipo": "personas",
+      "anios": 2,
+      "filas": 413,
+      "rho_conteo_pob": 0.56,
+      "rho_tasa_pob": -0.068,
+      "pct_valor_modal": 4.122,
+      "control_publicacion": false
+    },
+    {
+      "id": "i24",
+      "inst": "SENESCYT",
+      "nombre": "Oferta académica de IES",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 132,
+      "rho_conteo_pob": 0.706,
+      "rho_tasa_pob": 0.282,
+      "pct_valor_modal": 7.576,
+      "control_publicacion": false
+    },
+    {
+      "id": "i25",
+      "inst": "SPPAT",
+      "nombre": "Beneficiarios gastos funerarios",
+      "tipo": "personas",
+      "anios": 4,
+      "filas": 560,
+      "rho_conteo_pob": 0.66,
+      "rho_tasa_pob": -0.222,
+      "pct_valor_modal": 19.015,
+      "control_publicacion": false
+    },
+    {
+      "id": "i26",
+      "inst": "SPPAT",
+      "nombre": "Beneficiarios por fallecimiento",
+      "tipo": "personas",
+      "anios": 4,
+      "filas": 586,
+      "rho_conteo_pob": 0.651,
+      "rho_tasa_pob": -0.146,
+      "pct_valor_modal": 8.824,
+      "control_publicacion": false
+    },
+    {
+      "id": "i27",
+      "inst": "SPPAT",
+      "nombre": "Fallecidos en accidentes de tránsito",
+      "tipo": "personas",
+      "anios": 3,
+      "filas": 507,
+      "rho_conteo_pob": 0.817,
+      "rho_tasa_pob": -0.052,
+      "pct_valor_modal": 16.667,
+      "control_publicacion": false
+    },
+    {
+      "id": "i28",
+      "inst": "SRI",
+      "nombre": "Emisores de comprobantes electrónicos",
+      "tipo": "personas_no",
+      "anios": 2,
+      "filas": 439,
+      "rho_conteo_pob": 0.841,
+      "rho_tasa_pob": 0.067,
+      "pct_valor_modal": 4.099,
+      "control_publicacion": false
+    },
+    {
+      "id": "i29",
+      "inst": "SRI",
+      "nombre": "Ventas y compras",
+      "tipo": "personas_no",
+      "anios": 8,
+      "filas": 1768,
+      "rho_conteo_pob": 0.612,
+      "rho_tasa_pob": -0.974,
+      "pct_valor_modal": 5.204,
+      "control_publicacion": false
+    },
+    {
+      "id": "i30",
+      "inst": "STECSDI",
+      "nombre": "Gestantes en programas MIES",
+      "tipo": "personas",
+      "anios": 2,
+      "filas": 435,
+      "rho_conteo_pob": 0.907,
+      "rho_tasa_pob": -0.022,
+      "pct_valor_modal": 2.07,
+      "control_publicacion": false
+    },
+    {
+      "id": "i31",
+      "inst": "STECSDI",
+      "nombre": "Menores de 24 meses con alerta",
+      "tipo": "personas",
+      "anios": 2,
+      "filas": 436,
+      "rho_conteo_pob": 0.907,
+      "rho_tasa_pob": -0.0,
+      "pct_valor_modal": 1.606,
+      "control_publicacion": false
+    }
+  ]
+}

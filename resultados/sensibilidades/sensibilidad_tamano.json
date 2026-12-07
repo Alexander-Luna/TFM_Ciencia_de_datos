@@ -1,0 +1,40 @@
+{
+ "filas_elegibles_<5000": 5.7,
+ "top30_<5000": 1,
+ "filas_elegibles_<10000": 16.8,
+ "top30_<10000": 4,
+ "filas_elegibles_<20000": 36.0,
+ "top30_<20000": 7,
+ "rho_abs_logCL_vs_logpob": 0.032,
+ "sd_logCL_por_cuartil_poblacion": {
+  "Q1 (más pequeños)": 0.968,
+  "Q2": 1.096,
+  "Q3": 1.212,
+  "Q4 (más grandes)": 1.098
+ },
+ "limites_cuartiles": [
+  2251,
+  13661,
+  29508,
+  64667,
+  2746403
+ ],
+ "excluyendo_<5000": {
+  "filas": 739,
+  "casos_originales_que_quedan": 29,
+  "de_ellos_en_nueva_lista": 25,
+  "jaccard_lista_nueva_vs_original_restringida": 0.706
+ },
+ "excluyendo_<10000": {
+  "filas": 653,
+  "casos_originales_que_quedan": 26,
+  "de_ellos_en_nueva_lista": 21,
+  "jaccard_lista_nueva_vs_original_restringida": 0.625
+ },
+ "top30_votos": {
+  "0": 1,
+  "1": 13,
+  "2": 9,
+  "3": 7
+ }
+}

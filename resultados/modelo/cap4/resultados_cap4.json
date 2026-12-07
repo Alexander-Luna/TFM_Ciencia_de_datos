@@ -1,0 +1,593 @@
+{
+  "top30_max_imputado": 0,
+  "top30_inst_imputado": {},
+  "top30_inst_obs": {
+    "MAATE": 11,
+    "PRESIDENCIA": 6,
+    "MPCEIP": 5,
+    "STECSDI": 4,
+    "MREMH": 2,
+    "ACESS": 2
+  },
+  "reproduccion": {
+    "v2": [
+      449,
+      6,
+      87.9
+    ],
+    "v3": [
+      1281,
+      4,
+      75.1
+    ]
+  },
+  "configuracion_elegida": {
+    "ventana": "2022-2025",
+    "umbral_ind": 0.25,
+    "umbral_fila": 0.3,
+    "filas": 784,
+    "indicadores": 9,
+    "instituciones": 7,
+    "densidad": 62.5,
+    "celdas_obs": 4411,
+    "cumple": true
+  },
+  "n_configuraciones_que_cumplen": 24,
+  "indicadores_contenido": 20,
+  "indicadores_control": [
+    "IESS · Encuesta Seguro Social Campesino"
+  ],
+  "indicadores_elegida": [
+    "ACESS · Permisos de funcionamiento",
+    "MCYP · RUAC artistas y gestores",
+    "MPCEIP · Inspección de control posterior",
+    "MREMH · Movilidad humana: vulnerabilidades",
+    "MAATE · Volumen forestal destino final",
+    "MAATE · Volumen forestal unidades móviles",
+    "PRESIDENCIA · Atención ciudadana",
+    "STECSDI · Gestantes en programas MIES",
+    "STECSDI · Menores de 24 meses con alerta"
+  ],
+  "indicadores_v3_tasas": [
+    "ACESS · Permisos de funcionamiento",
+    "MCYP · RUAC artistas y gestores",
+    "PRESIDENCIA · Atención ciudadana"
+  ],
+  "modelos": {
+    "v3_tasas": {
+      "matriz": [
+        1293,
+        3
+      ],
+      "cantones": 221,
+      "densidad": 67.2,
+      "consenso_2de3": 62,
+      "corr_S_cobertura": 0.087,
+      "corr_S_poblacion": -0.02,
+      "jaccard_semillas": [
+        0.899,
+        0.714
+      ],
+      "jaccard_submuestras": [
+        0.79,
+        0.622
+      ],
+      "jaccard_top30_vs_baseline": 0.304,
+      "filas_elegibles": 1293,
+      "top30_quito_gye_cuenca": 0,
+      "top30_cantones_distintos": 22
+    },
+    "elegida_historia": {
+      "matriz": [
+        784,
+        9
+      ],
+      "cantones": 221,
+      "densidad": 62.5,
+      "consenso_2de3": 27,
+      "corr_S_cobertura": 0.065,
+      "corr_S_poblacion": 0.092,
+      "jaccard_semillas": [
+        0.901,
+        0.818
+      ],
+      "jaccard_submuestras": [
+        0.723,
+        0.622
+      ],
+      "jaccard_top30_vs_baseline": 0.304,
+      "filas_elegibles": 784,
+      "top30_quito_gye_cuenca": 0,
+      "top30_cantones_distintos": 21,
+      "top30_dominante_imputado": 11
+    },
+    "elegida_neutra": {
+      "matriz": [
+        784,
+        9
+      ],
+      "cantones": 221,
+      "densidad": 62.5,
+      "consenso_2de3": 28,
+      "corr_S_cobertura": 0.556,
+      "corr_S_poblacion": 0.109,
+      "jaccard_semillas": [
+        0.943,
+        0.875
+      ],
+      "jaccard_submuestras": [
+        0.819,
+        0.579
+      ],
+      "jaccard_top30_vs_baseline": 0.304,
+      "filas_elegibles": 784,
+      "top30_quito_gye_cuenca": 1,
+      "top30_cantones_distintos": 28,
+      "top30_dominante_imputado": 0,
+      "jaccard_top30_vs_historia": 0.224
+    },
+    "elegida": {
+      "matriz": [
+        784,
+        9
+      ],
+      "cantones": 221,
+      "densidad": 62.5,
+      "consenso_2de3": 27,
+      "corr_S_cobertura": 0.065,
+      "corr_S_poblacion": 0.092,
+      "jaccard_semillas": [
+        0.865,
+        0.765
+      ],
+      "jaccard_submuestras": [
+        0.719,
+        0.538
+      ],
+      "jaccard_top30_vs_baseline": 0.25,
+      "filas_elegibles": 547,
+      "top30_quito_gye_cuenca": 0,
+      "top30_cantones_distintos": 24,
+      "top30_dominante_imputado": 0,
+      "jaccard_top30_vs_historia": 0.463
+    }
+  },
+  "inyeccion": {
+    "A": {
+      "S_ens": {
+        "recall5": 0.612,
+        "sd": 0.053,
+        "p30": 0.498
+      },
+      "Baseline": {
+        "recall5": 0.683,
+        "sd": 0.053,
+        "p30": 0.555
+      }
+    },
+    "B": {
+      "S_ens": {
+        "recall5": 0.525,
+        "sd": 0.062,
+        "p30": 0.425
+      },
+      "Baseline": {
+        "recall5": 0.27,
+        "sd": 0.074,
+        "p30": 0.182
+      }
+    }
+  },
+  "r5": {
+    "violaciones_total": 0,
+    "filas_canton_anio": 0,
+    "en_matriz_elegida": 0,
+    "capacidad_umbral": 48,
+    "recall_consenso": null,
+    "recall_top5pct_S": null,
+    "recall_top5pct_base": null
+  },
+  "r5_por_indicador": [
+    {
+      "ind": "i02",
+      "filas": 219,
+      "violaciones": 0,
+      "max_razon": 0.04,
+      "indicador": "CONADIS · Registro nacional de discapacidades"
+    },
+    {
+      "ind": "i13",
+      "filas": 1019,
+      "violaciones": 0,
+      "max_razon": 0.03,
+      "indicador": "MCYP · RUAC artistas y gestores"
+    },
+    {
+      "ind": "i14",
+      "filas": 43,
+      "violaciones": 0,
+      "max_razon": 0.03,
+      "indicador": "MIDENA · Servicio cívico militar"
+    },
+    {
+      "ind": "i16",
+      "filas": 612,
+      "violaciones": 0,
+      "max_razon": 0.01,
+      "indicador": "MREMH · Movilidad humana: vulnerabilidades"
+    },
+    {
+      "ind": "i21",
+      "filas": 708,
+      "violaciones": 0,
+      "max_razon": 0.0,
+      "indicador": "PRESIDENCIA · Atención ciudadana"
+    },
+    {
+      "ind": "i23",
+      "filas": 30,
+      "violaciones": 0,
+      "max_razon": 0.02,
+      "indicador": "RC · Firma electrónica"
+    },
+    {
+      "ind": "i25",
+      "filas": 435,
+      "violaciones": 0,
+      "max_razon": 0.02,
+      "indicador": "STECSDI · Gestantes en programas MIES"
+    },
+    {
+      "ind": "i26",
+      "filas": 436,
+      "violaciones": 0,
+      "max_razon": 0.03,
+      "indicador": "STECSDI · Menores de 24 meses con alerta"
+    },
+    {
+      "ind": "i27",
+      "filas": 413,
+      "violaciones": 0,
+      "max_razon": 0.06,
+      "indicador": "SDH · Registros de atención"
+    }
+  ],
+  "diagnostico": [
+    {
+      "id": "i01",
+      "inst": "ACESS",
+      "nombre": "Permisos de funcionamiento",
+      "tipo": "personas_no",
+      "anios": 4,
+      "filas": 878,
+      "rho_conteo_pob": 0.802,
+      "rho_tasa_pob": -0.042,
+      "pct_valor_modal": 5.719,
+      "control_publicacion": false
+    },
+    {
+      "id": "i02",
+      "inst": "CONADIS",
+      "nombre": "Registro nacional de discapacidades",
+      "tipo": "personas",
+      "anios": 1,
+      "filas": 219,
+      "rho_conteo_pob": 0.879,
+      "rho_tasa_pob": -0.78,
+      "pct_valor_modal": 1.37,
+      "control_publicacion": false
+    },
+    {
+      "id": "i03",
+      "inst": "IESS",
+      "nombre": "Encuesta Seguro Social Campesino",
+      "tipo": "control",
+      "anios": 6,
+      "filas": 1286,
+      "rho_conteo_pob": 0.011,
+      "rho_tasa_pob": -0.959,
+      "pct_valor_modal": 98.598,
+      "control_publicacion": true
+    },
+    {
+      "id": "i04",
+      "inst": "INEC",
+      "nombre": "Siniestros de tránsito 2019",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 173,
+      "rho_conteo_pob": 0.77,
+      "rho_tasa_pob": 0.211,
+      "pct_valor_modal": 6.358,
+      "control_publicacion": false
+    },
+    {
+      "id": "i05",
+      "inst": "INPC",
+      "nombre": "Patrimonio cultural inmaterial",
+      "tipo": "personas_no",
+      "anios": 7,
+      "filas": 106,
+      "rho_conteo_pob": -0.14,
+      "rho_tasa_pob": -0.766,
+      "pct_valor_modal": 37.037,
+      "control_publicacion": false
+    },
+    {
+      "id": "i06",
+      "inst": "MAG",
+      "nombre": "Precios, mercados mayoristas",
+      "tipo": "precio",
+      "anios": 2,
+      "filas": 40,
+      "rho_conteo_pob": 0.741,
+      "rho_tasa_pob": -0.374,
+      "pct_valor_modal": 5.013,
+      "control_publicacion": false
+    },
+    {
+      "id": "i07",
+      "inst": "MAG",
+      "nombre": "Precios, extractoras de aceite",
+      "tipo": "precio",
+      "anios": 4,
+      "filas": 36,
+      "rho_conteo_pob": 0.054,
+      "rho_tasa_pob": -0.775,
+      "pct_valor_modal": 11.111,
+      "control_publicacion": false
+    },
+    {
+      "id": "i08",
+      "inst": "MAG",
+      "nombre": "Precios, acopio de granos",
+      "tipo": "precio",
+      "anios": 4,
+      "filas": 201,
+      "rho_conteo_pob": -0.039,
+      "rho_tasa_pob": -0.485,
+      "pct_valor_modal": 9.434,
+      "control_publicacion": false
+    },
+    {
+      "id": "i09",
+      "inst": "MAG",
+      "nombre": "Precios, acopio de cacao",
+      "tipo": "precio",
+      "anios": 4,
+      "filas": 264,
+      "rho_conteo_pob": 0.415,
+      "rho_tasa_pob": -0.425,
+      "pct_valor_modal": 3.826,
+      "control_publicacion": false
+    },
+    {
+      "id": "i10",
+      "inst": "MAG",
+      "nombre": "Precios, molinos empresariales",
+      "tipo": "precio",
+      "anios": 4,
+      "filas": 24,
+      "rho_conteo_pob": -0.208,
+      "rho_tasa_pob": -0.911,
+      "pct_valor_modal": 16.667,
+      "control_publicacion": false
+    },
+    {
+      "id": "i11",
+      "inst": "MAG",
+      "nombre": "Precios, piladoras",
+      "tipo": "precio",
+      "anios": 4,
+      "filas": 128,
+      "rho_conteo_pob": -0.04,
+      "rho_tasa_pob": -0.696,
+      "pct_valor_modal": 3.125,
+      "control_publicacion": false
+    },
+    {
+      "id": "i12",
+      "inst": "MAG",
+      "nombre": "Precios, acopio de café",
+      "tipo": "precio",
+      "anios": 4,
+      "filas": 119,
+      "rho_conteo_pob": 0.006,
+      "rho_tasa_pob": -0.681,
+      "pct_valor_modal": 8.448,
+      "control_publicacion": false
+    },
+    {
+      "id": "i13",
+      "inst": "MCYP",
+      "nombre": "RUAC artistas y gestores",
+      "tipo": "personas",
+      "anios": 5,
+      "filas": 1019,
+      "rho_conteo_pob": 0.706,
+      "rho_tasa_pob": 0.172,
+      "pct_valor_modal": 8.333,
+      "control_publicacion": false
+    },
+    {
+      "id": "i14",
+      "inst": "MIDENA",
+      "nombre": "Servicio cívico militar",
+      "tipo": "personas",
+      "anios": 2,
+      "filas": 43,
+      "rho_conteo_pob": 0.318,
+      "rho_tasa_pob": -0.582,
+      "pct_valor_modal": 9.674,
+      "control_publicacion": false
+    },
+    {
+      "id": "i15",
+      "inst": "MPCEIP",
+      "nombre": "Inspección de control posterior",
+      "tipo": "personas_no",
+      "anios": 4,
+      "filas": 304,
+      "rho_conteo_pob": 0.555,
+      "rho_tasa_pob": -0.206,
+      "pct_valor_modal": 6.552,
+      "control_publicacion": false
+    },
+    {
+      "id": "i16",
+      "inst": "MREMH",
+      "nombre": "Movilidad humana: vulnerabilidades",
+      "tipo": "personas",
+      "anios": 3,
+      "filas": 612,
+      "rho_conteo_pob": 0.578,
+      "rho_tasa_pob": -0.166,
+      "pct_valor_modal": 6.22,
+      "control_publicacion": false
+    },
+    {
+      "id": "i17",
+      "inst": "MAATE",
+      "nombre": "Focos de calor",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 192,
+      "rho_conteo_pob": 0.297,
+      "rho_tasa_pob": -0.26,
+      "pct_valor_modal": 7.292,
+      "control_publicacion": false
+    },
+    {
+      "id": "i18",
+      "inst": "MAATE",
+      "nombre": "Superficie bajo conservación",
+      "tipo": "personas_no",
+      "anios": 2,
+      "filas": 376,
+      "rho_conteo_pob": 0.236,
+      "rho_tasa_pob": -0.604,
+      "pct_valor_modal": 5.585,
+      "control_publicacion": false
+    },
+    {
+      "id": "i19",
+      "inst": "MAATE",
+      "nombre": "Volumen forestal destino final",
+      "tipo": "personas_no",
+      "anios": 3,
+      "filas": 443,
+      "rho_conteo_pob": 0.644,
+      "rho_tasa_pob": 0.081,
+      "pct_valor_modal": 3.378,
+      "control_publicacion": false
+    },
+    {
+      "id": "i20",
+      "inst": "MAATE",
+      "nombre": "Volumen forestal unidades móviles",
+      "tipo": "personas_no",
+      "anios": 3,
+      "filas": 353,
+      "rho_conteo_pob": 0.516,
+      "rho_tasa_pob": -0.111,
+      "pct_valor_modal": 16.26,
+      "control_publicacion": false
+    },
+    {
+      "id": "i21",
+      "inst": "PRESIDENCIA",
+      "nombre": "Atención ciudadana",
+      "tipo": "personas",
+      "anios": 4,
+      "filas": 708,
+      "rho_conteo_pob": 0.719,
+      "rho_tasa_pob": -0.019,
+      "pct_valor_modal": 16.315,
+      "control_publicacion": false
+    },
+    {
+      "id": "i22",
+      "inst": "RC",
+      "nombre": "Base transaccional SIR",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 163,
+      "rho_conteo_pob": 0.735,
+      "rho_tasa_pob": -0.823,
+      "pct_valor_modal": 5.521,
+      "control_publicacion": false
+    },
+    {
+      "id": "i23",
+      "inst": "RC",
+      "nombre": "Firma electrónica",
+      "tipo": "personas",
+      "anios": 1,
+      "filas": 30,
+      "rho_conteo_pob": 0.834,
+      "rho_tasa_pob": -0.742,
+      "pct_valor_modal": 6.667,
+      "control_publicacion": false
+    },
+    {
+      "id": "i24",
+      "inst": "RC",
+      "nombre": "Certificados en agencias",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 163,
+      "rho_conteo_pob": 0.824,
+      "rho_tasa_pob": -0.864,
+      "pct_valor_modal": 1.84,
+      "control_publicacion": false
+    },
+    {
+      "id": "i25",
+      "inst": "STECSDI",
+      "nombre": "Gestantes en programas MIES",
+      "tipo": "personas",
+      "anios": 2,
+      "filas": 435,
+      "rho_conteo_pob": 0.907,
+      "rho_tasa_pob": -0.022,
+      "pct_valor_modal": 2.07,
+      "control_publicacion": false
+    },
+    {
+      "id": "i26",
+      "inst": "STECSDI",
+      "nombre": "Menores de 24 meses con alerta",
+      "tipo": "personas",
+      "anios": 2,
+      "filas": 436,
+      "rho_conteo_pob": 0.907,
+      "rho_tasa_pob": -0.0,
+      "pct_valor_modal": 1.606,
+      "control_publicacion": false
+    },
+    {
+      "id": "i27",
+      "inst": "SDH",
+      "nombre": "Registros de atención",
+      "tipo": "personas",
+      "anios": 2,
+      "filas": 413,
+      "rho_conteo_pob": 0.56,
+      "rho_tasa_pob": -0.068,
+      "pct_valor_modal": 4.122,
+      "control_publicacion": false
+    },
+    {
+      "id": "i28",
+      "inst": "ECU911",
+      "nombre": "Emergencias",
+      "tipo": "personas_no",
+      "anios": 1,
+      "filas": 220,
+      "rho_conteo_pob": 0.889,
+      "rho_tasa_pob": 0.145,
+      "pct_valor_modal": 1.364,
+      "control_publicacion": false
+    }
+  ]
+}
